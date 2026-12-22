@@ -1,0 +1,42 @@
+==========================================================
+CYNARIS INTERNSHIP — WEEK 1 SUBMISSION (COPY-PASTE READY)
+Project: RetailSense Pvt Ltd | Milestone: Dataset prep + baseline
+==========================================================
+
+--- PASTE INTO "Your Work / Summary *" BOX ---
+
+Completed all three Week 1 tasks (brief restatement, full data pack inventory, and 3 acceptance-criteria mapping) plus leak-free preprocessing and reproducible baseline modeling on the RetailSense Pvt Ltd data pack.
+
+1) Dataset Inventory & Quality Audit:
+- aiml_ecommerce_clickstream.csv: 1,000 rows x 16 cols (940 unique users, 2023-01-02 to 2024-12-29, 0 duplicate IDs). Missing values: 266 blanks in search_query (26.6%). Target label_purchased: 556 positive (55.6%) / 444 negative (44.4%).
+- aiml_product_reviews.csv: 800 rows x 11 cols (200 unique products, 2023-01-01 to 2024-12-31, 0 missing values). Sentiment: 483 positive (60.4%), 166 negative (20.8%), 151 neutral (18.9%); rating >= 4: 84.25%.
+- aiml_test_cases.json: 50 purchase_prediction cases (EC-TC-001 to EC-TC-050; 32 positive / 18 negative).
+
+Key Data-Quality & Schema Findings:
+- Clickstream purchase_made vs label_purchased agree on only 51.9% of rows (chi2=0.358, p=0.550); 254 rows have purchase_made=0 with order_value_inr>0, and 226 rows have purchase_made=1 with order_value_inr=0.
+- Reviews contain only 8 repeated text templates independent of sentiment (chi2=9.576, p=0.793), and rating vs sentiment is non-significant (p=0.053).
+- Schema gap: EC-TC test cases expect user_device (Mobile/Desktop only; no Tablet), session_mins, and prior_purchases (absent from clickstream).
+
+2) Preprocessing Decisions:
+- Imputed 266 missing search_query entries with "no_search" and added has_search flag.
+- Engineered month, is_weekend, and cart_per_view (add_to_cart / product_views).
+- Excluded IDs, raw date, purchase_made, and order_value_inr from clean features to prevent spurious leakage.
+- One-hot encoded categoricals (57 features) and z-score scaled numerics strictly on the training split (80/20 stratified, seed=42).
+
+3) Baseline Results (Clickstream, 800 train / 200 held-out test):
+- Majority Dummy: Accuracy 55.5%, F1 0.714, ROC-AUC 0.500
+- Logistic Regression (L2, Clean): Accuracy 57.5%, Precision 0.583, Recall 0.820, F1 0.682, ROC-AUC 0.531 (CM: TN=24, FP=65, FN=20, TP=91)
+- Decision Tree (max_depth=5): Accuracy 52.0%, Precision 0.547, Recall 0.784, F1 0.644, ROC-AUC 0.523
+- Leakage Check (LogReg w/ purchase_made + order_value_inr): Accuracy 55.0%, ROC-AUC 0.526 (confirms no hidden predictive signal)
+- EC-TC Suite Check (50 cases, overlapping features only): Accuracy 58.0%, F1 0.734, ROC-AUC 0.458
+
+4) Deliverable Uploaded:
+- RetailSense_Week1_Summary.pdf (1-page executive summary covering Tasks 1-3, EDA stats, preprocessing decisions, baseline metrics, confusion matrix, and AC mapping across Weeks 1-4).
+- Companion reproducible code & cleaned datasets included in RetailSense_Week1_Package.zip.
+
+--- BEFORE CLICKING SUBMIT ---
+[ ] Move Task 1 ("Restate the RetailSense Pvt Ltd brief in your own words") to DONE
+[ ] Move Task 2 ("Inventory the RetailSense data pack...") to DONE
+[ ] Move Task 3 ("Map the 3 RetailSense Pvt Ltd acceptance criteria to weeks") to DONE
+[ ] Upload RetailSense_Week1_Summary.pdf (or RetailSense_Week1_Package.zip — both are well under 10 MB)
+[ ] Paste the summary text above and click Submit Milestone

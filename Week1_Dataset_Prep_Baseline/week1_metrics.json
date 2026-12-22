@@ -1,0 +1,262 @@
+{
+  "clickstream_eda": {
+    "rows": 1000,
+    "cols": 16,
+    "unique_sessions": 1000,
+    "unique_users": 940,
+    "users_with_multiple_sessions": 55,
+    "max_sessions_per_user": 3,
+    "date_range": [
+      "2023-01-02",
+      "2024-12-29"
+    ],
+    "missing_search_query": 266,
+    "missing_search_query_pct": 26.6,
+    "device_counts": {
+      "Desktop": 195,
+      "Tablet": 206,
+      "Mobile": 599
+    },
+    "cities_count": 10,
+    "categories_count": 10,
+    "label_purchased_counts": {
+      "0": 444,
+      "1": 556
+    },
+    "purchase_made_counts": {
+      "0": 413,
+      "1": 587
+    },
+    "purchase_vs_label_agreement_pct": 51.9,
+    "purchase_vs_label_crosstab": {
+      "0_0": 188,
+      "0_1": 225,
+      "1_0": 256,
+      "1_1": 331
+    },
+    "pm0_order_val_gt0": 254,
+    "pm1_order_val_eq0": 226,
+    "numeric_stats": {
+      "product_views": {
+        "min": 1.0,
+        "max": 30.0,
+        "mean": 15.83,
+        "std": 8.79
+      },
+      "add_to_cart": {
+        "min": 0.0,
+        "max": 5.0,
+        "mean": 2.51,
+        "std": 1.71
+      },
+      "order_value_inr": {
+        "min": 0.0,
+        "max": 8960.02,
+        "mean": 2839.57,
+        "std": 2961.78
+      },
+      "session_duration_mins": {
+        "min": 1.0,
+        "max": 44.9,
+        "mean": 23.26,
+        "std": 12.81
+      }
+    },
+    "chi2_tests_vs_label_purchased": {
+      "purchase_made": {
+        "chi2": 0.3579,
+        "df": 1,
+        "p_value": 0.5497
+      },
+      "device": {
+        "chi2": 1.5094,
+        "df": 2,
+        "p_value": 0.4701
+      },
+      "category": {
+        "chi2": 9.1603,
+        "df": 9,
+        "p_value": 0.4226
+      },
+      "discount_applied": {
+        "chi2": 0.1197,
+        "df": 1,
+        "p_value": 0.7293
+      },
+      "return_visitor": {
+        "chi2": 0.8594,
+        "df": 1,
+        "p_value": 0.3539
+      },
+      "recommendation_clicked": {
+        "chi2": 0.2675,
+        "df": 1,
+        "p_value": 0.605
+      }
+    }
+  },
+  "reviews_eda": {
+    "rows": 800,
+    "cols": 11,
+    "unique_reviews": 800,
+    "unique_products": 200,
+    "missing_values": 0,
+    "date_range": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "rating_counts": {
+      "1": 28,
+      "2": 35,
+      "3": 63,
+      "4": 268,
+      "5": 406
+    },
+    "high_rating_ge4_pct": 84.25,
+    "sentiment_counts": {
+      "neutral": 151,
+      "positive": 483,
+      "negative": 166
+    },
+    "unique_review_texts": 8,
+    "chi2_rating_vs_sentiment": {
+      "chi2": 15.3618,
+      "df": 8,
+      "p_value": 0.0525
+    },
+    "chi2_text_vs_sentiment": {
+      "chi2": 9.5759,
+      "df": 14,
+      "p_value": 0.7925
+    }
+  },
+  "test_cases_eda": {
+    "count": 50,
+    "model_target": {
+      "purchase_prediction": 50
+    },
+    "expected_label_counts": {
+      "0": 18,
+      "1": 32
+    },
+    "user_device_counts": {
+      "Desktop": 24,
+      "Mobile": 26
+    },
+    "prior_purchases_range": [
+      0,
+      10
+    ],
+    "session_mins_range": [
+      1.0,
+      44.6
+    ]
+  },
+  "week1_baselines_clickstream_80_20": {
+    "train_size": 800,
+    "test_size": 200,
+    "num_features_encoded": 57,
+    "majority_class_dummy": {
+      "accuracy": 0.555,
+      "precision": 0.555,
+      "recall": 1.0,
+      "f1": 0.7138,
+      "roc_auc": 0.5,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 89,
+        "fn": 0,
+        "tp": 111
+      }
+    },
+    "logistic_regression": {
+      "accuracy": 0.575,
+      "precision": 0.5833,
+      "recall": 0.8198,
+      "f1": 0.6816,
+      "roc_auc": 0.531,
+      "confusion_matrix": {
+        "tn": 24,
+        "fp": 65,
+        "fn": 20,
+        "tp": 91
+      }
+    },
+    "decision_tree_depth5": {
+      "accuracy": 0.52,
+      "precision": 0.5472,
+      "recall": 0.7838,
+      "f1": 0.6444,
+      "roc_auc": 0.5226,
+      "confusion_matrix": {
+        "tn": 17,
+        "fp": 72,
+        "fn": 24,
+        "tp": 87
+      }
+    },
+    "logistic_regression_with_pm_ov_check": {
+      "accuracy": 0.55,
+      "precision": 0.5669,
+      "recall": 0.8018,
+      "f1": 0.6642,
+      "roc_auc": 0.5262,
+      "confusion_matrix": {
+        "tn": 21,
+        "fp": 68,
+        "fn": 22,
+        "tp": 89
+      }
+    },
+    "top_lr_features": [
+      {
+        "feature": "city=Jaipur",
+        "weight": -0.1908
+      },
+      {
+        "feature": "device=Desktop",
+        "weight": 0.1849
+      },
+      {
+        "feature": "category=Grocery",
+        "weight": -0.1542
+      },
+      {
+        "feature": "session_duration_mins",
+        "weight": -0.146
+      },
+      {
+        "feature": "city=Mumbai",
+        "weight": 0.1447
+      },
+      {
+        "feature": "category=Auto",
+        "weight": -0.1414
+      },
+      {
+        "feature": "city=Delhi",
+        "weight": 0.1269
+      },
+      {
+        "feature": "category=Toys",
+        "weight": 0.1257
+      }
+    ]
+  },
+  "week1_json_test_suite_check": {
+    "note": "Trained on overlapping features only (category, device, session_duration_mins); prior_purchases unavailable in clickstream schema.",
+    "logistic_regression_on_50_ec_tc": {
+      "accuracy": 0.58,
+      "precision": 0.617,
+      "recall": 0.9062,
+      "f1": 0.7342,
+      "roc_auc": 0.4583,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 18,
+        "fn": 3,
+        "tp": 29
+      }
+    }
+  }
+}
