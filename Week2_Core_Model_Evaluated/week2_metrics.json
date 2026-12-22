@@ -1,0 +1,692 @@
+{
+  "dataset": "aiml_product_reviews.csv (800 reviews; stratified 600 train / 200 held-out test, seed=42)",
+  "task_a_3class_sentiment": {
+    "task": "3-Class Sentiment (positive / neutral / negative)",
+    "classes": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "train_size": 600,
+    "test_size": 200,
+    "include_rating": true,
+    "train_class_dist": {
+      "negative": 125,
+      "neutral": 113,
+      "positive": 362
+    },
+    "test_class_dist": {
+      "negative": 41,
+      "neutral": 38,
+      "positive": 121
+    },
+    "num_features": 64,
+    "models": {
+      "Majority Dummy": {
+        "accuracy": 0.605,
+        "macro_precision": 0.2017,
+        "macro_recall": 0.3333,
+        "macro_f1": 0.2513,
+        "weighted_f1": 0.4561,
+        "per_class": {
+          "negative": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 41
+          },
+          "neutral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 38
+          },
+          "positive": {
+            "precision": 0.605,
+            "recall": 1.0,
+            "f1": 0.7539,
+            "support": 121
+          }
+        },
+        "confusion_matrix": {
+          "negative": {
+            "negative": 0,
+            "neutral": 0,
+            "positive": 41
+          },
+          "neutral": {
+            "negative": 0,
+            "neutral": 0,
+            "positive": 38
+          },
+          "positive": {
+            "negative": 0,
+            "neutral": 0,
+            "positive": 121
+          }
+        },
+        "correct": 121,
+        "total": 200
+      },
+      "Multinomial Naive Bayes": {
+        "accuracy": 0.495,
+        "macro_precision": 0.3541,
+        "macro_recall": 0.3553,
+        "macro_f1": 0.3443,
+        "weighted_f1": 0.4736,
+        "per_class": {
+          "negative": {
+            "precision": 0.2353,
+            "recall": 0.2927,
+            "f1": 0.2609,
+            "support": 41
+          },
+          "neutral": {
+            "precision": 0.2,
+            "recall": 0.0789,
+            "f1": 0.1132,
+            "support": 38
+          },
+          "positive": {
+            "precision": 0.6269,
+            "recall": 0.6942,
+            "f1": 0.6588,
+            "support": 121
+          }
+        },
+        "confusion_matrix": {
+          "negative": {
+            "negative": 12,
+            "neutral": 6,
+            "positive": 23
+          },
+          "neutral": {
+            "negative": 8,
+            "neutral": 3,
+            "positive": 27
+          },
+          "positive": {
+            "negative": 31,
+            "neutral": 6,
+            "positive": 84
+          }
+        },
+        "correct": 99,
+        "total": 200
+      },
+      "Logistic Regression (L2)": {
+        "accuracy": 0.61,
+        "macro_precision": 0.3704,
+        "macro_recall": 0.3415,
+        "macro_f1": 0.2684,
+        "weighted_f1": 0.4685,
+        "per_class": {
+          "negative": {
+            "precision": 0.5,
+            "recall": 0.0244,
+            "f1": 0.0465,
+            "support": 41
+          },
+          "neutral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 38
+          },
+          "positive": {
+            "precision": 0.6111,
+            "recall": 1.0,
+            "f1": 0.7586,
+            "support": 121
+          }
+        },
+        "confusion_matrix": {
+          "negative": {
+            "negative": 1,
+            "neutral": 0,
+            "positive": 40
+          },
+          "neutral": {
+            "negative": 1,
+            "neutral": 0,
+            "positive": 37
+          },
+          "positive": {
+            "negative": 0,
+            "neutral": 0,
+            "positive": 121
+          }
+        },
+        "correct": 122,
+        "total": 200
+      },
+      "Decision Tree (d=5)": {
+        "accuracy": 0.57,
+        "macro_precision": 0.1969,
+        "macro_recall": 0.314,
+        "macro_f1": 0.242,
+        "weighted_f1": 0.4393,
+        "per_class": {
+          "negative": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 41
+          },
+          "neutral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 38
+          },
+          "positive": {
+            "precision": 0.5907,
+            "recall": 0.9421,
+            "f1": 0.7261,
+            "support": 121
+          }
+        },
+        "confusion_matrix": {
+          "negative": {
+            "negative": 0,
+            "neutral": 0,
+            "positive": 41
+          },
+          "neutral": {
+            "negative": 0,
+            "neutral": 0,
+            "positive": 38
+          },
+          "positive": {
+            "negative": 5,
+            "neutral": 2,
+            "positive": 114
+          }
+        },
+        "correct": 114,
+        "total": 200
+      },
+      "Random Forest Ensemble (25 trees)": {
+        "accuracy": 0.605,
+        "macro_precision": 0.2017,
+        "macro_recall": 0.3333,
+        "macro_f1": 0.2513,
+        "weighted_f1": 0.4561,
+        "per_class": {
+          "negative": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 41
+          },
+          "neutral": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 38
+          },
+          "positive": {
+            "precision": 0.605,
+            "recall": 1.0,
+            "f1": 0.7539,
+            "support": 121
+          }
+        },
+        "confusion_matrix": {
+          "negative": {
+            "negative": 0,
+            "neutral": 0,
+            "positive": 41
+          },
+          "neutral": {
+            "negative": 0,
+            "neutral": 0,
+            "positive": 38
+          },
+          "positive": {
+            "negative": 0,
+            "neutral": 0,
+            "positive": 121
+          }
+        },
+        "correct": 121,
+        "total": 200
+      }
+    }
+  },
+  "task_b_binary_sentiment": {
+    "task": "Binary Sentiment (positive vs non_positive)",
+    "classes": [
+      "non_positive",
+      "positive"
+    ],
+    "train_size": 600,
+    "test_size": 200,
+    "include_rating": true,
+    "train_class_dist": {
+      "non_positive": 238,
+      "positive": 362
+    },
+    "test_class_dist": {
+      "non_positive": 79,
+      "positive": 121
+    },
+    "num_features": 64,
+    "models": {
+      "Majority Dummy": {
+        "accuracy": 0.605,
+        "macro_precision": 0.3025,
+        "macro_recall": 0.5,
+        "macro_f1": 0.3769,
+        "weighted_f1": 0.4561,
+        "per_class": {
+          "non_positive": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 79
+          },
+          "positive": {
+            "precision": 0.605,
+            "recall": 1.0,
+            "f1": 0.7539,
+            "support": 121
+          }
+        },
+        "confusion_matrix": {
+          "non_positive": {
+            "non_positive": 0,
+            "positive": 79
+          },
+          "positive": {
+            "non_positive": 0,
+            "positive": 121
+          }
+        },
+        "correct": 121,
+        "total": 200,
+        "roc_auc": 0.5,
+        "binary_precision": 0.605,
+        "binary_recall": 1.0,
+        "binary_f1": 0.7539
+      },
+      "Multinomial Naive Bayes": {
+        "accuracy": 0.535,
+        "macro_precision": 0.4731,
+        "macro_recall": 0.4795,
+        "macro_f1": 0.4635,
+        "weighted_f1": 0.5046,
+        "per_class": {
+          "non_positive": {
+            "precision": 0.3542,
+            "recall": 0.2152,
+            "f1": 0.2677,
+            "support": 79
+          },
+          "positive": {
+            "precision": 0.5921,
+            "recall": 0.7438,
+            "f1": 0.6593,
+            "support": 121
+          }
+        },
+        "confusion_matrix": {
+          "non_positive": {
+            "non_positive": 17,
+            "positive": 62
+          },
+          "positive": {
+            "non_positive": 31,
+            "positive": 90
+          }
+        },
+        "correct": 107,
+        "total": 200,
+        "roc_auc": 0.4938,
+        "binary_precision": 0.5921,
+        "binary_recall": 0.7438,
+        "binary_f1": 0.6593
+      },
+      "Logistic Regression (L2)": {
+        "accuracy": 0.59,
+        "macro_precision": 0.5144,
+        "macro_recall": 0.5052,
+        "macro_f1": 0.4459,
+        "weighted_f1": 0.5052,
+        "per_class": {
+          "non_positive": {
+            "precision": 0.4211,
+            "recall": 0.1013,
+            "f1": 0.1633,
+            "support": 79
+          },
+          "positive": {
+            "precision": 0.6077,
+            "recall": 0.9091,
+            "f1": 0.7285,
+            "support": 121
+          }
+        },
+        "confusion_matrix": {
+          "non_positive": {
+            "non_positive": 8,
+            "positive": 71
+          },
+          "positive": {
+            "non_positive": 11,
+            "positive": 110
+          }
+        },
+        "correct": 118,
+        "total": 200,
+        "roc_auc": 0.5018,
+        "binary_precision": 0.6077,
+        "binary_recall": 0.9091,
+        "binary_f1": 0.7285
+      },
+      "Decision Tree (d=5)": {
+        "accuracy": 0.585,
+        "macro_precision": 0.5225,
+        "macro_recall": 0.512,
+        "macro_f1": 0.4767,
+        "weighted_f1": 0.5267,
+        "per_class": {
+          "non_positive": {
+            "precision": 0.4333,
+            "recall": 0.1646,
+            "f1": 0.2385,
+            "support": 79
+          },
+          "positive": {
+            "precision": 0.6118,
+            "recall": 0.8595,
+            "f1": 0.7148,
+            "support": 121
+          }
+        },
+        "confusion_matrix": {
+          "non_positive": {
+            "non_positive": 13,
+            "positive": 66
+          },
+          "positive": {
+            "non_positive": 17,
+            "positive": 104
+          }
+        },
+        "correct": 117,
+        "total": 200,
+        "roc_auc": 0.5077,
+        "binary_precision": 0.6118,
+        "binary_recall": 0.8595,
+        "binary_f1": 0.7148
+      },
+      "Random Forest Ensemble (25 trees)": {
+        "accuracy": 0.57,
+        "macro_precision": 0.4122,
+        "macro_recall": 0.4777,
+        "macro_f1": 0.393,
+        "weighted_f1": 0.4618,
+        "per_class": {
+          "non_positive": {
+            "precision": 0.2308,
+            "recall": 0.038,
+            "f1": 0.0652,
+            "support": 79
+          },
+          "positive": {
+            "precision": 0.5936,
+            "recall": 0.9174,
+            "f1": 0.7208,
+            "support": 121
+          }
+        },
+        "confusion_matrix": {
+          "non_positive": {
+            "non_positive": 3,
+            "positive": 76
+          },
+          "positive": {
+            "non_positive": 10,
+            "positive": 111
+          }
+        },
+        "correct": 114,
+        "total": 200,
+        "roc_auc": 0.4907,
+        "binary_precision": 0.5936,
+        "binary_recall": 0.9174,
+        "binary_f1": 0.7208
+      }
+    }
+  },
+  "task_c_binary_satisfaction_ge4": {
+    "task": "Binary Satisfaction Proxy (rating >= 4 vs <= 3)",
+    "classes": [
+      "satisfied_4_5",
+      "unsatisfied_1_3"
+    ],
+    "train_size": 600,
+    "test_size": 200,
+    "include_rating": false,
+    "train_class_dist": {
+      "satisfied_4_5": 505,
+      "unsatisfied_1_3": 95
+    },
+    "test_class_dist": {
+      "satisfied_4_5": 169,
+      "unsatisfied_1_3": 31
+    },
+    "num_features": 63,
+    "models": {
+      "Majority Dummy": {
+        "accuracy": 0.845,
+        "macro_precision": 0.4225,
+        "macro_recall": 0.5,
+        "macro_f1": 0.458,
+        "weighted_f1": 0.774,
+        "per_class": {
+          "satisfied_4_5": {
+            "precision": 0.845,
+            "recall": 1.0,
+            "f1": 0.916,
+            "support": 169
+          },
+          "unsatisfied_1_3": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 31
+          }
+        },
+        "confusion_matrix": {
+          "satisfied_4_5": {
+            "satisfied_4_5": 169,
+            "unsatisfied_1_3": 0
+          },
+          "unsatisfied_1_3": {
+            "satisfied_4_5": 31,
+            "unsatisfied_1_3": 0
+          }
+        },
+        "correct": 169,
+        "total": 200,
+        "roc_auc": 0.5,
+        "binary_precision": 0.845,
+        "binary_recall": 1.0,
+        "binary_f1": 0.916
+      },
+      "Multinomial Naive Bayes": {
+        "accuracy": 0.725,
+        "macro_precision": 0.4676,
+        "macro_recall": 0.4685,
+        "macro_f1": 0.4681,
+        "weighted_f1": 0.7232,
+        "per_class": {
+          "satisfied_4_5": {
+            "precision": 0.8353,
+            "recall": 0.8402,
+            "f1": 0.8378,
+            "support": 169
+          },
+          "unsatisfied_1_3": {
+            "precision": 0.1,
+            "recall": 0.0968,
+            "f1": 0.0984,
+            "support": 31
+          }
+        },
+        "confusion_matrix": {
+          "satisfied_4_5": {
+            "satisfied_4_5": 142,
+            "unsatisfied_1_3": 27
+          },
+          "unsatisfied_1_3": {
+            "satisfied_4_5": 28,
+            "unsatisfied_1_3": 3
+          }
+        },
+        "correct": 145,
+        "total": 200,
+        "roc_auc": 0.4321,
+        "binary_precision": 0.8353,
+        "binary_recall": 0.8402,
+        "binary_f1": 0.8378
+      },
+      "Logistic Regression (L2)": {
+        "accuracy": 0.845,
+        "macro_precision": 0.4225,
+        "macro_recall": 0.5,
+        "macro_f1": 0.458,
+        "weighted_f1": 0.774,
+        "per_class": {
+          "satisfied_4_5": {
+            "precision": 0.845,
+            "recall": 1.0,
+            "f1": 0.916,
+            "support": 169
+          },
+          "unsatisfied_1_3": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 31
+          }
+        },
+        "confusion_matrix": {
+          "satisfied_4_5": {
+            "satisfied_4_5": 169,
+            "unsatisfied_1_3": 0
+          },
+          "unsatisfied_1_3": {
+            "satisfied_4_5": 31,
+            "unsatisfied_1_3": 0
+          }
+        },
+        "correct": 169,
+        "total": 200,
+        "roc_auc": 0.4862,
+        "binary_precision": 0.845,
+        "binary_recall": 1.0,
+        "binary_f1": 0.916
+      },
+      "Decision Tree (d=5)": {
+        "accuracy": 0.83,
+        "macro_precision": 0.5231,
+        "macro_recall": 0.5043,
+        "macro_f1": 0.4811,
+        "weighted_f1": 0.7747,
+        "per_class": {
+          "satisfied_4_5": {
+            "precision": 0.8462,
+            "recall": 0.9763,
+            "f1": 0.9066,
+            "support": 169
+          },
+          "unsatisfied_1_3": {
+            "precision": 0.2,
+            "recall": 0.0323,
+            "f1": 0.0556,
+            "support": 31
+          }
+        },
+        "confusion_matrix": {
+          "satisfied_4_5": {
+            "satisfied_4_5": 165,
+            "unsatisfied_1_3": 4
+          },
+          "unsatisfied_1_3": {
+            "satisfied_4_5": 30,
+            "unsatisfied_1_3": 1
+          }
+        },
+        "correct": 166,
+        "total": 200,
+        "roc_auc": 0.5186,
+        "binary_precision": 0.8462,
+        "binary_recall": 0.9763,
+        "binary_f1": 0.9066
+      },
+      "Random Forest Ensemble (25 trees)": {
+        "accuracy": 0.845,
+        "macro_precision": 0.4225,
+        "macro_recall": 0.5,
+        "macro_f1": 0.458,
+        "weighted_f1": 0.774,
+        "per_class": {
+          "satisfied_4_5": {
+            "precision": 0.845,
+            "recall": 1.0,
+            "f1": 0.916,
+            "support": 169
+          },
+          "unsatisfied_1_3": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 31
+          }
+        },
+        "confusion_matrix": {
+          "satisfied_4_5": {
+            "satisfied_4_5": 169,
+            "unsatisfied_1_3": 0
+          },
+          "unsatisfied_1_3": {
+            "satisfied_4_5": 31,
+            "unsatisfied_1_3": 0
+          }
+        },
+        "correct": 169,
+        "total": 200,
+        "roc_auc": 0.4182,
+        "binary_precision": 0.845,
+        "binary_recall": 1.0,
+        "binary_f1": 0.916
+      }
+    }
+  },
+  "cv_5fold_lr_accuracy": {
+    "task_a_3class_sentiment_folds": [
+      0.65,
+      0.65,
+      0.5375,
+      0.6375,
+      0.5437
+    ],
+    "task_a_mean": 0.6037,
+    "task_c_satisfaction_ge4_folds": [
+      0.8875,
+      0.8063,
+      0.85,
+      0.8375,
+      0.8313
+    ],
+    "task_c_mean": 0.8425
+  },
+  "artifacts_versioned": [
+    "models/retailsense_model_v1.0.0.json (3-class sentiment)",
+    "models/retailsense_model_v2.0.0.json (binary satisfaction >= 4 stars)",
+    "week2_heldout_200_predictions.csv (200-row evidence log)"
+  ]
+}
