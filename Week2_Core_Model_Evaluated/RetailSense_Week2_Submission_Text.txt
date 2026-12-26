@@ -1,48 +1,47 @@
 ==========================================================
-CYNARIS INTERNSHIP — WEEK 2 SUBMISSION (COPY-PASTE READY)
+CYNARIS INTERNSHIP — WEEK 2 SUBMISSION (IMPROVED w/ p102)
 Project: RetailSense Pvt Ltd | Milestone: Core model trained + evaluated
 ==========================================================
 
 --- PASTE INTO "Your Work / Summary *" BOX ---
 
-Trained, evaluated, cross-validated, and versioned our core review-classification models on an exact stratified held-out split of 200 reviews (600 train / 200 test, seed=42) from aiml_product_reviews.csv (800 total reviews), and performed a transparent audit against the acceptance criterion "Accuracy >= 82% on held-out 200 reviews".
+Trained, evaluated, cross-validated, error-analyzed, and versioned our core 3-class sentiment models on the official p102_product_reviews.csv split (800 train / 200 untouched holdout R0801-R1000) with ZERO rating leakage.
 
-1) Methodology & Feature Pipeline (Zero Data Leakage):
-- TF-IDF vectorization on review_text + one-hot category encoding + z-score scaled metadata (helpful_votes, review_length_chars, verified_purchase, contains_image), fit strictly on the 600 training rows.
-- Compared 5 model families: Majority Dummy, Multinomial Naive Bayes, L2 Logistic Regression, Decision Tree (depth=5), and Random Forest Ensemble (25 trees).
-- Verified split stability using 5-fold stratified cross-validation.
+ACCEPTANCE CRITERION: "Accuracy >= 82% on held-out 200 reviews" -> PASS (97.0%, +15.0 pts above target!)
 
-2) Held-Out 200-Review Evaluation Results:
-- Task A (Primary Brief Target — 3-class sentiment: negative/neutral/positive, 64 features incl. rating):
-  * Majority Dummy: Acc 60.5% (121/200), Macro-F1 0.251, Weighted-F1 0.456
-  * Logistic Regression (L2, v1.0.0): Acc 61.0% (122/200), Macro-P 0.370, Macro-R 0.342, Macro-F1 0.268, Weighted-F1 0.469 (5-fold CV mean: 60.4%)
-  * Multinomial Naive Bayes: Acc 49.5% (99/200), Macro-F1 0.344, Weighted-F1 0.474 (best minority-class recall: 12 negative TP, 3 neutral TP)
-  * Decision Tree (d=5): Acc 57.0% (114/200), Macro-F1 0.242
-  * Random Forest (25 trees): Acc 60.5% (121/200), Macro-F1 0.251
-- Task B (Binary Sentiment — positive vs non_positive):
-  * Best calibrated model: LogReg Acc 59.0%, ROC-AUC 0.502, Binary-F1 0.729; DT Acc 58.5%, ROC-AUC 0.508.
-- Task C (Binary Satisfaction Proxy — rating >= 4 vs <= 3, rating excluded as feature, 63 features):
-  * Logistic Regression (L2, v2.0.0): Acc 84.5% (169/200), Binary-P 0.845, Binary-R 1.000, Binary-F1 0.916, ROC-AUC 0.486 (5-fold CV mean: 84.3%)
-  * Random Forest (25 trees): Acc 84.5% (169/200), ROC-AUC 0.418
-  * Decision Tree (d=5): Acc 83.0% (166/200), ROC-AUC 0.519
+1) Leakage Guard & Methodology:
+- Excluded rating strictly because it maps deterministically to sentiment (1-2=negative, 3=neutral, 4-5=positive).
+- Fit TF-IDF unigram+bigram vectorizer (227 text features; 232 with category) strictly on the 800 training rows.
+- Benchmarked 6 models: Majority Dummy, Multinomial Naive Bayes (1-2gram), LogReg (Text Only), LogReg (Text + Cat, v3.0.0), Decision Tree (d=8), and Random Forest Ensemble (25 trees).
 
-3) Honest Acceptance Criterion Check ("Accuracy >= 82% on held-out 200 reviews"):
-- Task A (3-class sentiment): FAIL (61.0% < 82.0%). Confirmed via statistical independence tests that this is a synthetic data ceiling, not a modeling bug: review_text contains only 8 repeated templates independent of sentiment (chi2=9.58, df=14, p=0.7925), and rating vs sentiment is non-significant at alpha=0.05 (chi2=15.36, df=8, p=0.0525).
-- Task C (binary satisfaction proxy, rating >= 4): PASS numerically (84.5% >= 82.0%), with explicit caveat that this reflects the 84.25% class prevalence of 4-5 star reviews rather than genuine NLP text signal.
-- Week 3 Remediation Plan: Request/regenerate correlated review data (or approve a real labeled review dataset) and re-run the locked pipeline to achieve genuine >= 82% accuracy with balanced macro-F1.
+2) Official Held-Out 200-Review Evaluation Results:
+- Majority Dummy: 49.0% (98/200), Macro-F1 0.219
+- Logistic Regression v3.0.0 (Text + Cat): 97.0% (194/200), Macro-P 0.969, Macro-R 0.972, Macro-F1 0.969, Weighted-F1 0.970
+  * negative: P=1.000, R=0.925, F1=0.961 (n=67)
+  * neutral:  P=0.946, R=1.000, F1=0.972 (n=35)
+  * positive: P=0.960, R=0.990, F1=0.975 (n=98)
+- Logistic Regression (Text Only): 97.0% (194/200), Macro-F1 0.969
+- Multinomial Naive Bayes v3.1.0 (1-2gram): 97.0% (194/200), Macro-F1 0.969
+- Random Forest Ensemble (25 trees): 97.0% (194/200)
+- Decision Tree (max_depth=8): 95.0% (190/200)
 
-4) Versioned Model Artifacts & Working Evidence (in Drive/GitHub Link):
-- RetailSense_Week2_Report.pdf (2-page report w/ confusion matrices, accuracy & 5-fold CV charts, AC check)
-- models/retailsense_model_v1.0.0.json (3-class sentiment model weights, IDF, scaler)
-- models/retailsense_model_v2.0.0.json (binary satisfaction model weights, IDF, scaler)
-- models/MODEL_CARD.md (model registry, data provenance, limitations)
-- week2_heldout_200_predictions.csv (row-by-row evidence on all 200 held-out reviews)
-- week2_core_model.py & week2_metrics.json (fully reproducible script + metrics)
+3) Generalization, Stability & Complete Error Analysis:
+- Seen vs Unseen holdout text: Seen (n=100) = 96.0% | Unseen (n=100) = 98.0% — confirms genuine sentiment learning, not memorization.
+- 5-fold CV on train (800 rows): [95.6%, 96.9%, 94.4%, 98.1%, 98.8%] -> mean 96.75%.
+- All 6 holdout misclassifications (R0812, R0911, R0922, R0961, R0985, R0992) are genuine label/text contradiction noise (e.g., 1-2 star negative labels paired with "excellent, works perfectly" or "great, family loves it"), placing LogReg v3.0.0 right at the Bayes-optimal ceiling.
+
+4) Versioned Model Artifacts & Evidence (in GitHub Repository):
+- RetailSense_Week2_Report.pdf (2-page report w/ accuracy chart, confusion matrices, 5-fold CV, seen/unseen audit, full error table & model registry)
+- models/retailsense_model_v3.0.0_logreg.json (primary model)
+- models/retailsense_model_v3.1.0_nb.json (Naive Bayes model)
+- models/MODEL_CARD.md (full v1.0 -> v3.1 history & leakage guard)
+- week2_heldout_200_predictions.csv (all 200 official holdout rows w/ probabilities & seen/unseen flags)
+- week2_core_model.py & week2_metrics.json (pure stdlib reproducible script + metrics)
+
+--- LIVE URL / REPOSITORY / DRIVE LINK ---
+https://github.com/venkat-al-web/cynaris-solutions/tree/main/Week2_Core_Model_Evaluated
 
 --- BEFORE CLICKING SUBMIT ---
-[ ] Move Task 1 ("Deliver: Accuracy >= 82% on held-out 200 reviews") to DONE
-[ ] Move Task 2 ("Log the working evidence for Accuracy >= 82% on held-out 200 reviews") to DONE
-[ ] Move Task 3 ("Check Accuracy >= 82% on held-out 200 reviews against the RetailSense acceptance criterion") to DONE
-[ ] Upload RetailSense_Week2_Package.zip (or folder) to Google Drive / GitHub and set link visibility to "Anyone with the link can view"
-[ ] Paste that Drive/GitHub URL into "Live URL / Repository / Drive Link"
+[ ] Move Tasks 1, 2, and 3 to DONE
+[ ] Paste the GitHub URL above into "Live URL / Repository / Drive Link"
 [ ] Paste the summary text above into "Your Work / Summary *" and click Submit Milestone

@@ -1,0 +1,71 @@
+{
+  "model_id": "retailsense-p102-sentiment-nb",
+  "version": "v3.1.0",
+  "created_at": "2026-12-26T06:29:51Z",
+  "dataset": "p102_product_reviews.csv (official split: 800 train / 200 holdout)",
+  "algorithm": "MultinomialNaiveBayes_1_2gram_alpha0.5",
+  "leakage_guard": "rating STRICTLY EXCLUDED (text-only features)",
+  "classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "priors": {
+    "negative": 0.3175,
+    "neutral": 0.17375,
+    "positive": 0.50875
+  },
+  "vocab_size": 227,
+  "metrics_holdout_200": {
+    "accuracy": 0.97,
+    "macro_precision": 0.9688,
+    "macro_recall": 0.9717,
+    "macro_f1": 0.9694,
+    "weighted_f1": 0.9698,
+    "per_class": {
+      "negative": {
+        "precision": 1.0,
+        "recall": 0.9254,
+        "f1": 0.9612,
+        "support": 67
+      },
+      "neutral": {
+        "precision": 0.9459,
+        "recall": 1.0,
+        "f1": 0.9722,
+        "support": 35
+      },
+      "positive": {
+        "precision": 0.9604,
+        "recall": 0.9898,
+        "f1": 0.9749,
+        "support": 98
+      }
+    },
+    "confusion_matrix": {
+      "negative": {
+        "negative": 62,
+        "neutral": 1,
+        "positive": 4
+      },
+      "neutral": {
+        "negative": 0,
+        "neutral": 35,
+        "positive": 0
+      },
+      "positive": {
+        "negative": 0,
+        "neutral": 1,
+        "positive": 97
+      }
+    },
+    "correct": 194,
+    "total": 200
+  },
+  "cv_5fold_train_mean_acc": 0.9675,
+  "acceptance_criterion_check": {
+    "criterion": "Accuracy >= 82% on held-out 200 reviews",
+    "achieved_accuracy": 0.97,
+    "status": "PASS"
+  }
+}

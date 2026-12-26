@@ -1,201 +1,201 @@
-review_id,product_id,category,rating,true_sentiment,nb_pred_sentiment,lr_pred_sentiment,rf_pred_sentiment,lr_prob_positive,lr_prob_neutral,lr_prob_negative,sentiment_correct_lr,true_satisfaction_ge4,lr_pred_satisfaction_ge4
-REV-0408,PROD-0015,Home & Kitchen,3,positive,positive,positive,positive,0.6178,0.2503,0.1319,1,unsatisfied_1_3,N/A
-REV-0565,PROD-0162,Home & Kitchen,5,positive,negative,positive,positive,0.6667,0.1755,0.1578,1,satisfied_4_5,N/A
-REV-0520,PROD-0053,Toys,5,positive,positive,positive,positive,0.6406,0.1528,0.2066,1,satisfied_4_5,N/A
-REV-0662,PROD-0096,Electronics,4,positive,negative,positive,positive,0.5411,0.1122,0.3467,1,satisfied_4_5,N/A
-REV-0390,PROD-0095,Furniture,4,neutral,neutral,positive,positive,0.6149,0.2701,0.115,0,satisfied_4_5,N/A
-REV-0450,PROD-0183,Sports,5,negative,negative,positive,positive,0.446,0.3585,0.1955,0,satisfied_4_5,N/A
-REV-0354,PROD-0092,Sports,4,neutral,neutral,positive,positive,0.4577,0.4038,0.1385,0,satisfied_4_5,N/A
-REV-0183,PROD-0083,Furniture,4,positive,positive,positive,positive,0.6312,0.1812,0.1876,1,satisfied_4_5,N/A
-REV-0132,PROD-0187,Sports,5,positive,negative,positive,positive,0.4716,0.2145,0.3139,1,satisfied_4_5,N/A
-REV-0621,PROD-0030,Electronics,5,negative,positive,positive,positive,0.7164,0.1127,0.1709,0,satisfied_4_5,satisfied_4_5
-REV-0363,PROD-0035,Furniture,4,negative,positive,positive,positive,0.6948,0.1772,0.128,0,satisfied_4_5,N/A
-REV-0715,PROD-0012,Toys,4,neutral,positive,positive,positive,0.6104,0.1487,0.2408,0,satisfied_4_5,N/A
-REV-0275,PROD-0166,Auto,4,positive,positive,positive,positive,0.656,0.1337,0.2103,1,satisfied_4_5,N/A
-REV-0651,PROD-0179,Auto,4,neutral,positive,positive,positive,0.6033,0.1248,0.2719,0,satisfied_4_5,N/A
-REV-0395,PROD-0048,Furniture,4,neutral,positive,positive,positive,0.6351,0.1994,0.1655,0,satisfied_4_5,satisfied_4_5
-REV-0410,PROD-0195,Sports,5,positive,positive,positive,positive,0.6524,0.242,0.1056,1,satisfied_4_5,N/A
-REV-0421,PROD-0004,Clothing,5,neutral,positive,positive,positive,0.6748,0.1564,0.1687,0,satisfied_4_5,N/A
-REV-0194,PROD-0190,Sports,3,neutral,positive,positive,positive,0.5904,0.218,0.1916,0,unsatisfied_1_3,N/A
-REV-0626,PROD-0159,Auto,5,neutral,positive,positive,positive,0.7065,0.1374,0.1561,0,satisfied_4_5,satisfied_4_5
-REV-0632,PROD-0075,Home & Kitchen,5,positive,positive,positive,positive,0.7295,0.1597,0.1108,1,satisfied_4_5,N/A
-REV-0612,PROD-0121,Clothing,4,neutral,positive,positive,positive,0.6493,0.1142,0.2365,0,satisfied_4_5,N/A
-REV-0756,PROD-0136,Sports,3,positive,positive,positive,positive,0.5501,0.2099,0.24,1,unsatisfied_1_3,N/A
-REV-0600,PROD-0013,Toys,5,positive,positive,positive,positive,0.7004,0.1259,0.1736,1,satisfied_4_5,N/A
-REV-0634,PROD-0043,Beauty,5,positive,negative,positive,positive,0.5448,0.1948,0.2604,1,satisfied_4_5,satisfied_4_5
-REV-0165,PROD-0082,Auto,4,neutral,neutral,positive,positive,0.6243,0.2453,0.1303,0,satisfied_4_5,N/A
-REV-0680,PROD-0152,Furniture,5,negative,negative,positive,positive,0.6245,0.2076,0.1679,0,satisfied_4_5,N/A
-REV-0401,PROD-0087,Electronics,5,positive,negative,positive,positive,0.5491,0.091,0.36,1,satisfied_4_5,N/A
-REV-0557,PROD-0087,Books,5,positive,positive,positive,positive,0.6488,0.1299,0.2213,1,satisfied_4_5,N/A
-REV-0221,PROD-0066,Books,4,neutral,positive,positive,positive,0.6008,0.138,0.2612,0,satisfied_4_5,N/A
-REV-0370,PROD-0081,Auto,5,positive,negative,positive,positive,0.4979,0.1487,0.3535,1,satisfied_4_5,N/A
-REV-0721,PROD-0116,Home & Kitchen,5,positive,negative,positive,positive,0.5405,0.2609,0.1986,1,satisfied_4_5,N/A
-REV-0732,PROD-0177,Toys,5,negative,positive,positive,positive,0.6439,0.106,0.2501,0,satisfied_4_5,N/A
-REV-0206,PROD-0176,Auto,5,positive,positive,positive,positive,0.7424,0.1622,0.0954,1,satisfied_4_5,N/A
-REV-0286,PROD-0125,Home & Kitchen,5,negative,neutral,positive,positive,0.6923,0.2142,0.0935,0,satisfied_4_5,N/A
-REV-0084,PROD-0125,Toys,4,neutral,positive,positive,positive,0.6172,0.2166,0.1663,0,satisfied_4_5,satisfied_4_5
-REV-0016,PROD-0056,Beauty,5,positive,positive,positive,positive,0.6252,0.2375,0.1373,1,satisfied_4_5,satisfied_4_5
-REV-0280,PROD-0042,Books,5,neutral,positive,positive,positive,0.6175,0.1433,0.2392,0,satisfied_4_5,N/A
-REV-0647,PROD-0022,Books,5,neutral,negative,negative,positive,0.3767,0.1089,0.5144,0,satisfied_4_5,N/A
-REV-0575,PROD-0057,Home & Kitchen,5,positive,positive,positive,positive,0.7212,0.1538,0.1249,1,satisfied_4_5,satisfied_4_5
-REV-0529,PROD-0169,Sports,5,positive,positive,positive,positive,0.7007,0.2081,0.0912,1,satisfied_4_5,N/A
-REV-0533,PROD-0167,Home & Kitchen,3,positive,negative,positive,positive,0.5563,0.2545,0.1892,1,unsatisfied_1_3,satisfied_4_5
-REV-0088,PROD-0052,Furniture,5,positive,positive,positive,positive,0.6,0.2391,0.1609,1,satisfied_4_5,N/A
-REV-0300,PROD-0013,Beauty,1,positive,positive,positive,positive,0.5523,0.2234,0.2243,1,unsatisfied_1_3,N/A
-REV-0169,PROD-0174,Home & Kitchen,5,negative,neutral,positive,positive,0.6703,0.1888,0.1409,0,satisfied_4_5,satisfied_4_5
-REV-0064,PROD-0044,Home & Kitchen,4,positive,positive,positive,positive,0.6718,0.2592,0.069,1,satisfied_4_5,N/A
-REV-0392,PROD-0119,Toys,5,negative,neutral,positive,positive,0.607,0.1647,0.2283,0,satisfied_4_5,N/A
-REV-0244,PROD-0033,Auto,5,positive,positive,positive,positive,0.7342,0.138,0.1278,1,satisfied_4_5,N/A
-REV-0086,PROD-0197,Toys,2,positive,negative,positive,positive,0.4649,0.2008,0.3343,1,unsatisfied_1_3,N/A
-REV-0018,PROD-0049,Beauty,4,positive,positive,positive,positive,0.6772,0.1702,0.1526,1,satisfied_4_5,satisfied_4_5
-REV-0196,PROD-0178,Home & Kitchen,4,neutral,positive,positive,positive,0.6956,0.1403,0.1641,0,satisfied_4_5,satisfied_4_5
-REV-0580,PROD-0052,Electronics,5,negative,negative,positive,positive,0.6074,0.1401,0.2525,0,satisfied_4_5,N/A
-REV-0398,PROD-0006,Toys,5,negative,positive,positive,positive,0.6289,0.2175,0.1536,0,satisfied_4_5,satisfied_4_5
-REV-0127,PROD-0118,Auto,5,positive,positive,positive,positive,0.7272,0.1455,0.1273,1,satisfied_4_5,N/A
-REV-0305,PROD-0068,Clothing,5,positive,negative,positive,positive,0.5372,0.2598,0.203,1,satisfied_4_5,N/A
-REV-0271,PROD-0041,Furniture,4,neutral,positive,positive,positive,0.5823,0.2332,0.1844,0,satisfied_4_5,N/A
-REV-0380,PROD-0095,Electronics,1,positive,positive,positive,positive,0.6025,0.2083,0.1892,1,unsatisfied_1_3,N/A
-REV-0320,PROD-0166,Auto,4,positive,neutral,positive,positive,0.5885,0.2099,0.2016,1,satisfied_4_5,N/A
-REV-0188,PROD-0082,Furniture,2,positive,positive,positive,positive,0.5916,0.2027,0.2057,1,unsatisfied_1_3,N/A
-REV-0017,PROD-0106,Auto,3,positive,positive,positive,positive,0.593,0.1931,0.2139,1,unsatisfied_1_3,satisfied_4_5
-REV-0588,PROD-0190,Grocery,5,negative,negative,positive,positive,0.4519,0.2298,0.3183,0,satisfied_4_5,N/A
-REV-0769,PROD-0186,Grocery,5,positive,positive,positive,positive,0.5961,0.1646,0.2393,1,satisfied_4_5,satisfied_4_5
-REV-0726,PROD-0025,Clothing,5,positive,positive,positive,positive,0.6216,0.1525,0.2258,1,satisfied_4_5,N/A
-REV-0082,PROD-0127,Beauty,3,negative,positive,positive,positive,0.6606,0.1475,0.1919,0,unsatisfied_1_3,N/A
-REV-0341,PROD-0157,Sports,4,neutral,positive,positive,positive,0.5671,0.2921,0.1408,0,satisfied_4_5,satisfied_4_5
-REV-0570,PROD-0102,Books,3,neutral,positive,positive,positive,0.4756,0.312,0.2124,0,unsatisfied_1_3,N/A
-REV-0781,PROD-0114,Auto,5,positive,negative,positive,positive,0.5041,0.2035,0.2924,1,satisfied_4_5,N/A
-REV-0189,PROD-0162,Home & Kitchen,5,neutral,positive,positive,positive,0.7622,0.1244,0.1135,0,satisfied_4_5,N/A
-REV-0007,PROD-0123,Toys,4,negative,positive,positive,positive,0.6074,0.1772,0.2154,0,satisfied_4_5,N/A
-REV-0656,PROD-0147,Grocery,5,positive,positive,positive,positive,0.5727,0.215,0.2123,1,satisfied_4_5,N/A
-REV-0615,PROD-0093,Electronics,4,negative,positive,positive,positive,0.6463,0.1454,0.2083,0,satisfied_4_5,N/A
-REV-0689,PROD-0087,Furniture,3,positive,neutral,positive,positive,0.4623,0.3603,0.1774,1,unsatisfied_1_3,N/A
-REV-0772,PROD-0046,Books,4,positive,positive,positive,positive,0.5806,0.194,0.2254,1,satisfied_4_5,satisfied_4_5
-REV-0435,PROD-0017,Beauty,4,positive,positive,positive,positive,0.6638,0.1625,0.1737,1,satisfied_4_5,N/A
-REV-0167,PROD-0072,Sports,4,positive,positive,positive,positive,0.5639,0.2652,0.1709,1,satisfied_4_5,N/A
-REV-0389,PROD-0017,Electronics,4,negative,positive,positive,positive,0.6727,0.1494,0.1779,0,satisfied_4_5,satisfied_4_5
-REV-0014,PROD-0176,Toys,4,negative,negative,positive,positive,0.5142,0.1914,0.2945,0,satisfied_4_5,N/A
-REV-0103,PROD-0035,Auto,4,positive,negative,positive,positive,0.4702,0.1733,0.3565,1,satisfied_4_5,N/A
-REV-0738,PROD-0170,Electronics,3,positive,positive,positive,positive,0.5803,0.1384,0.2813,1,unsatisfied_1_3,N/A
-REV-0061,PROD-0147,Electronics,2,positive,positive,positive,positive,0.5872,0.2183,0.1945,1,unsatisfied_1_3,N/A
-REV-0059,PROD-0031,Electronics,5,positive,positive,positive,positive,0.6929,0.1254,0.1816,1,satisfied_4_5,N/A
-REV-0418,PROD-0125,Books,5,positive,positive,positive,positive,0.5226,0.1822,0.2951,1,satisfied_4_5,N/A
-REV-0752,PROD-0146,Books,5,neutral,positive,positive,positive,0.6545,0.1547,0.1908,0,satisfied_4_5,N/A
-REV-0739,PROD-0197,Furniture,5,positive,neutral,positive,positive,0.6404,0.229,0.1306,1,satisfied_4_5,N/A
-REV-0560,PROD-0082,Sports,4,positive,negative,positive,positive,0.4351,0.3321,0.2328,1,satisfied_4_5,N/A
-REV-0383,PROD-0016,Furniture,4,positive,positive,positive,positive,0.6399,0.1983,0.1618,1,satisfied_4_5,N/A
-REV-0255,PROD-0099,Grocery,3,neutral,positive,positive,positive,0.5181,0.2446,0.2373,0,unsatisfied_1_3,N/A
-REV-0776,PROD-0086,Auto,5,positive,negative,positive,positive,0.5283,0.166,0.3057,1,satisfied_4_5,satisfied_4_5
-REV-0079,PROD-0127,Beauty,5,positive,positive,positive,positive,0.6897,0.1337,0.1766,1,satisfied_4_5,N/A
-REV-0159,PROD-0108,Electronics,5,negative,negative,positive,positive,0.6133,0.1953,0.1915,0,satisfied_4_5,N/A
-REV-0622,PROD-0057,Grocery,5,neutral,negative,positive,positive,0.4774,0.2605,0.2622,0,satisfied_4_5,N/A
-REV-0015,PROD-0018,Auto,5,negative,positive,positive,positive,0.6286,0.156,0.2154,0,satisfied_4_5,satisfied_4_5
-REV-0371,PROD-0169,Clothing,5,positive,positive,positive,positive,0.6695,0.1883,0.1422,1,satisfied_4_5,N/A
-REV-0695,PROD-0107,Home & Kitchen,3,positive,positive,positive,positive,0.5572,0.322,0.1208,1,unsatisfied_1_3,satisfied_4_5
-REV-0054,PROD-0130,Auto,5,positive,neutral,positive,positive,0.6479,0.208,0.1442,1,satisfied_4_5,N/A
-REV-0586,PROD-0052,Home & Kitchen,4,positive,positive,positive,positive,0.6993,0.18,0.1207,1,satisfied_4_5,N/A
-REV-0718,PROD-0108,Grocery,4,neutral,negative,positive,positive,0.4871,0.2483,0.2646,0,satisfied_4_5,satisfied_4_5
-REV-0704,PROD-0065,Beauty,4,neutral,positive,positive,positive,0.7243,0.1451,0.1306,0,satisfied_4_5,N/A
-REV-0283,PROD-0046,Home & Kitchen,5,positive,neutral,positive,positive,0.6127,0.3111,0.0762,1,satisfied_4_5,satisfied_4_5
-REV-0386,PROD-0029,Electronics,5,positive,positive,positive,positive,0.7557,0.1331,0.1112,1,satisfied_4_5,N/A
-REV-0277,PROD-0136,Books,5,neutral,positive,positive,positive,0.6287,0.1075,0.2638,0,satisfied_4_5,N/A
-REV-0796,PROD-0184,Auto,5,positive,positive,positive,positive,0.7148,0.127,0.1582,1,satisfied_4_5,N/A
-REV-0710,PROD-0017,Books,5,positive,positive,positive,positive,0.6112,0.2541,0.1347,1,satisfied_4_5,N/A
-REV-0021,PROD-0112,Clothing,5,positive,negative,positive,positive,0.4866,0.1246,0.3888,1,satisfied_4_5,N/A
-REV-0719,PROD-0079,Auto,5,positive,positive,positive,positive,0.6572,0.1151,0.2277,1,satisfied_4_5,N/A
-REV-0606,PROD-0092,Books,5,neutral,negative,positive,positive,0.4668,0.1176,0.4156,0,satisfied_4_5,satisfied_4_5
-REV-0416,PROD-0194,Books,4,positive,negative,positive,positive,0.5053,0.3053,0.1893,1,satisfied_4_5,N/A
-REV-0298,PROD-0013,Sports,4,positive,positive,positive,positive,0.5831,0.3163,0.1006,1,satisfied_4_5,N/A
-REV-0564,PROD-0038,Auto,4,positive,positive,positive,positive,0.6357,0.2271,0.1372,1,satisfied_4_5,N/A
-REV-0641,PROD-0145,Clothing,3,positive,negative,positive,positive,0.4543,0.1768,0.3689,1,unsatisfied_1_3,N/A
-REV-0052,PROD-0171,Beauty,1,positive,positive,positive,positive,0.5382,0.3257,0.136,1,unsatisfied_1_3,N/A
-REV-0203,PROD-0076,Grocery,5,negative,positive,positive,positive,0.528,0.2203,0.2517,0,satisfied_4_5,N/A
-REV-0260,PROD-0080,Home & Kitchen,5,positive,positive,positive,positive,0.7218,0.1199,0.1583,1,satisfied_4_5,N/A
-REV-0351,PROD-0040,Clothing,2,positive,positive,positive,positive,0.5571,0.1858,0.257,1,unsatisfied_1_3,satisfied_4_5
-REV-0175,PROD-0110,Home & Kitchen,5,negative,positive,positive,positive,0.7328,0.1655,0.1017,0,satisfied_4_5,N/A
-REV-0455,PROD-0157,Furniture,4,positive,negative,positive,positive,0.5132,0.1756,0.3112,1,satisfied_4_5,N/A
-REV-0051,PROD-0020,Home & Kitchen,5,positive,negative,positive,positive,0.6605,0.1677,0.1719,1,satisfied_4_5,N/A
-REV-0617,PROD-0138,Beauty,4,negative,positive,positive,positive,0.667,0.1173,0.2157,0,satisfied_4_5,N/A
-REV-0032,PROD-0169,Clothing,4,positive,negative,positive,positive,0.5138,0.1709,0.3153,1,satisfied_4_5,satisfied_4_5
-REV-0492,PROD-0002,Grocery,4,positive,positive,positive,positive,0.641,0.1815,0.1774,1,satisfied_4_5,satisfied_4_5
-REV-0660,PROD-0128,Auto,5,positive,positive,positive,positive,0.6074,0.1488,0.2438,1,satisfied_4_5,satisfied_4_5
-REV-0209,PROD-0043,Beauty,4,negative,negative,positive,positive,0.529,0.1374,0.3336,0,satisfied_4_5,N/A
-REV-0095,PROD-0123,Electronics,4,neutral,positive,positive,positive,0.7467,0.1274,0.1258,0,satisfied_4_5,satisfied_4_5
-REV-0158,PROD-0118,Toys,2,positive,positive,positive,positive,0.5706,0.147,0.2824,1,unsatisfied_1_3,N/A
-REV-0716,PROD-0046,Beauty,4,positive,negative,positive,positive,0.6292,0.191,0.1798,1,satisfied_4_5,N/A
-REV-0151,PROD-0108,Sports,5,positive,negative,positive,positive,0.5407,0.2843,0.175,1,satisfied_4_5,N/A
-REV-0441,PROD-0144,Toys,4,neutral,positive,positive,positive,0.6022,0.1761,0.2217,0,satisfied_4_5,N/A
-REV-0250,PROD-0121,Books,3,negative,positive,positive,positive,0.4932,0.1224,0.3844,0,unsatisfied_1_3,satisfied_4_5
-REV-0078,PROD-0160,Auto,3,negative,positive,positive,positive,0.5902,0.184,0.2258,0,unsatisfied_1_3,satisfied_4_5
-REV-0535,PROD-0168,Books,3,positive,positive,positive,positive,0.5293,0.3076,0.1631,1,unsatisfied_1_3,N/A
-REV-0043,PROD-0128,Home & Kitchen,5,positive,positive,positive,positive,0.7107,0.1808,0.1084,1,satisfied_4_5,N/A
-REV-0372,PROD-0098,Electronics,4,positive,positive,positive,positive,0.6458,0.1143,0.2399,1,satisfied_4_5,N/A
-REV-0285,PROD-0034,Home & Kitchen,4,positive,positive,positive,positive,0.652,0.1835,0.1644,1,satisfied_4_5,N/A
-REV-0379,PROD-0008,Beauty,5,positive,positive,positive,positive,0.6812,0.1249,0.1939,1,satisfied_4_5,satisfied_4_5
-REV-0614,PROD-0167,Beauty,5,neutral,positive,positive,positive,0.6609,0.1446,0.1945,0,satisfied_4_5,N/A
-REV-0471,PROD-0196,Books,3,positive,positive,positive,positive,0.5523,0.263,0.1847,1,unsatisfied_1_3,satisfied_4_5
-REV-0400,PROD-0110,Books,5,positive,positive,positive,positive,0.5944,0.1088,0.2968,1,satisfied_4_5,N/A
-REV-0111,PROD-0137,Clothing,5,neutral,negative,positive,positive,0.5218,0.1389,0.3393,0,satisfied_4_5,N/A
-REV-0420,PROD-0062,Home & Kitchen,5,positive,negative,positive,positive,0.654,0.1658,0.1802,1,satisfied_4_5,N/A
-REV-0311,PROD-0006,Beauty,2,negative,negative,positive,positive,0.4305,0.3673,0.2022,0,unsatisfied_1_3,satisfied_4_5
-REV-0659,PROD-0155,Electronics,5,positive,positive,positive,positive,0.7579,0.127,0.1151,1,satisfied_4_5,satisfied_4_5
-REV-0150,PROD-0032,Auto,4,positive,positive,positive,positive,0.6316,0.1686,0.1998,1,satisfied_4_5,N/A
-REV-0121,PROD-0149,Grocery,5,positive,positive,positive,positive,0.5633,0.2028,0.2339,1,satisfied_4_5,N/A
-REV-0268,PROD-0038,Books,4,neutral,negative,positive,positive,0.4589,0.1889,0.3522,0,satisfied_4_5,N/A
-REV-0042,PROD-0035,Clothing,5,positive,positive,positive,positive,0.6643,0.1505,0.1852,1,satisfied_4_5,N/A
-REV-0312,PROD-0075,Clothing,4,positive,positive,positive,positive,0.6263,0.1745,0.1992,1,satisfied_4_5,satisfied_4_5
-REV-0075,PROD-0092,Home & Kitchen,4,positive,positive,positive,positive,0.6896,0.2305,0.0799,1,satisfied_4_5,N/A
-REV-0325,PROD-0034,Toys,5,positive,negative,positive,positive,0.476,0.2255,0.2986,1,satisfied_4_5,N/A
-REV-0425,PROD-0090,Home & Kitchen,3,positive,positive,positive,positive,0.6633,0.2073,0.1294,1,unsatisfied_1_3,N/A
-REV-0764,PROD-0073,Toys,3,positive,positive,positive,positive,0.5285,0.1698,0.3017,1,unsatisfied_1_3,N/A
-REV-0683,PROD-0101,Beauty,4,positive,positive,positive,positive,0.6733,0.1623,0.1644,1,satisfied_4_5,N/A
-REV-0694,PROD-0166,Clothing,4,positive,positive,positive,positive,0.6987,0.1325,0.1688,1,satisfied_4_5,N/A
-REV-0403,PROD-0133,Sports,5,positive,positive,positive,positive,0.5581,0.3125,0.1294,1,satisfied_4_5,N/A
-REV-0670,PROD-0035,Books,5,negative,negative,positive,positive,0.5095,0.1792,0.3112,0,satisfied_4_5,N/A
-REV-0577,PROD-0157,Grocery,4,negative,negative,negative,positive,0.4054,0.1858,0.4088,1,satisfied_4_5,N/A
-REV-0705,PROD-0144,Auto,5,positive,positive,positive,positive,0.7108,0.1716,0.1177,1,satisfied_4_5,N/A
-REV-0315,PROD-0116,Books,4,positive,negative,positive,positive,0.5222,0.1808,0.2969,1,satisfied_4_5,N/A
-REV-0539,PROD-0001,Clothing,5,positive,positive,positive,positive,0.7048,0.1416,0.1536,1,satisfied_4_5,N/A
-REV-0717,PROD-0098,Electronics,4,positive,positive,positive,positive,0.606,0.1415,0.2525,1,satisfied_4_5,N/A
-REV-0112,PROD-0176,Toys,5,positive,positive,positive,positive,0.6319,0.2274,0.1407,1,satisfied_4_5,satisfied_4_5
-REV-0367,PROD-0019,Furniture,5,positive,positive,positive,positive,0.6537,0.1965,0.1498,1,satisfied_4_5,satisfied_4_5
-REV-0777,PROD-0118,Grocery,5,negative,neutral,positive,positive,0.5388,0.1913,0.27,0,satisfied_4_5,N/A
-REV-0661,PROD-0179,Toys,5,negative,positive,positive,positive,0.6861,0.1467,0.1672,0,satisfied_4_5,satisfied_4_5
-REV-0343,PROD-0141,Toys,4,positive,positive,positive,positive,0.5656,0.1266,0.3078,1,satisfied_4_5,satisfied_4_5
-REV-0691,PROD-0164,Sports,5,neutral,positive,positive,positive,0.62,0.2005,0.1795,0,satisfied_4_5,satisfied_4_5
-REV-0449,PROD-0136,Clothing,5,positive,positive,positive,positive,0.7116,0.12,0.1685,1,satisfied_4_5,N/A
-REV-0047,PROD-0072,Beauty,5,negative,positive,positive,positive,0.774,0.1305,0.0955,0,satisfied_4_5,N/A
-REV-0649,PROD-0001,Beauty,4,positive,negative,positive,positive,0.5661,0.2874,0.1465,1,satisfied_4_5,N/A
-REV-0009,PROD-0056,Beauty,2,neutral,positive,positive,positive,0.5906,0.2552,0.1542,0,unsatisfied_1_3,N/A
-REV-0491,PROD-0163,Clothing,4,positive,positive,positive,positive,0.6538,0.2021,0.1441,1,satisfied_4_5,N/A
-REV-0245,PROD-0037,Clothing,5,positive,positive,positive,positive,0.6594,0.0931,0.2475,1,satisfied_4_5,satisfied_4_5
-REV-0759,PROD-0051,Auto,3,negative,positive,positive,positive,0.6199,0.169,0.2111,0,unsatisfied_1_3,N/A
-REV-0306,PROD-0133,Home & Kitchen,5,positive,neutral,positive,positive,0.6145,0.2928,0.0927,1,satisfied_4_5,satisfied_4_5
-REV-0631,PROD-0029,Furniture,5,positive,positive,positive,positive,0.6657,0.1671,0.1672,1,satisfied_4_5,satisfied_4_5
-REV-0451,PROD-0084,Beauty,4,positive,negative,positive,positive,0.5599,0.1507,0.2894,1,satisfied_4_5,N/A
-REV-0242,PROD-0197,Furniture,5,positive,positive,positive,positive,0.6068,0.2428,0.1504,1,satisfied_4_5,N/A
-REV-0493,PROD-0009,Auto,5,positive,negative,positive,positive,0.6027,0.2142,0.1831,1,satisfied_4_5,satisfied_4_5
-REV-0236,PROD-0199,Beauty,5,negative,negative,positive,positive,0.6359,0.1534,0.2107,0,satisfied_4_5,N/A
-REV-0154,PROD-0055,Furniture,5,negative,negative,positive,positive,0.6479,0.2239,0.1281,0,satisfied_4_5,N/A
-REV-0789,PROD-0054,Home & Kitchen,4,positive,positive,positive,positive,0.6614,0.2383,0.1003,1,satisfied_4_5,N/A
-REV-0274,PROD-0077,Auto,5,positive,positive,positive,positive,0.5948,0.2538,0.1514,1,satisfied_4_5,satisfied_4_5
-REV-0431,PROD-0015,Books,5,negative,positive,positive,positive,0.6815,0.1396,0.1789,0,satisfied_4_5,satisfied_4_5
-REV-0665,PROD-0184,Toys,4,negative,positive,positive,positive,0.6204,0.1553,0.2243,0,satisfied_4_5,N/A
-REV-0734,PROD-0038,Toys,3,neutral,positive,positive,positive,0.6166,0.1417,0.2418,0,unsatisfied_1_3,N/A
-REV-0608,PROD-0120,Auto,5,positive,positive,positive,positive,0.6961,0.1306,0.1733,1,satisfied_4_5,N/A
-REV-0422,PROD-0082,Beauty,4,negative,positive,positive,positive,0.6659,0.1615,0.1727,0,satisfied_4_5,N/A
-REV-0160,PROD-0164,Furniture,4,positive,negative,positive,positive,0.5375,0.2491,0.2134,1,satisfied_4_5,satisfied_4_5
-REV-0176,PROD-0085,Toys,3,positive,negative,positive,positive,0.4226,0.1698,0.4077,1,unsatisfied_1_3,N/A
-REV-0525,PROD-0037,Beauty,5,neutral,negative,positive,positive,0.6043,0.1812,0.2145,0,satisfied_4_5,satisfied_4_5
-REV-0303,PROD-0167,Books,5,positive,negative,positive,positive,0.4764,0.2043,0.3192,1,satisfied_4_5,N/A
-REV-0249,PROD-0038,Home & Kitchen,4,negative,positive,positive,positive,0.7393,0.1486,0.1122,0,satisfied_4_5,N/A
-REV-0005,PROD-0019,Books,5,positive,positive,positive,positive,0.5865,0.1257,0.2877,1,satisfied_4_5,N/A
-REV-0674,PROD-0069,Home & Kitchen,4,negative,neutral,positive,positive,0.6036,0.1834,0.213,0,satisfied_4_5,N/A
-REV-0004,PROD-0193,Home & Kitchen,5,positive,positive,positive,positive,0.7262,0.1635,0.1103,1,satisfied_4_5,N/A
-REV-0083,PROD-0183,Clothing,4,negative,neutral,positive,positive,0.517,0.2408,0.2422,0,satisfied_4_5,N/A
-REV-0747,PROD-0094,Clothing,5,neutral,positive,positive,positive,0.6525,0.0981,0.2494,0,satisfied_4_5,satisfied_4_5
-REV-0108,PROD-0088,Toys,4,neutral,negative,positive,positive,0.4859,0.1684,0.3457,0,satisfied_4_5,N/A
-REV-0131,PROD-0015,Sports,5,positive,positive,positive,positive,0.5496,0.1885,0.2619,1,satisfied_4_5,N/A
-REV-0472,PROD-0054,Sports,4,negative,positive,positive,positive,0.6228,0.2076,0.1696,0,satisfied_4_5,satisfied_4_5
-REV-0483,PROD-0166,Electronics,4,negative,positive,positive,positive,0.6709,0.2317,0.0974,0,satisfied_4_5,satisfied_4_5
-REV-0293,PROD-0127,Clothing,5,neutral,positive,positive,positive,0.6855,0.1068,0.2077,0,satisfied_4_5,satisfied_4_5
+review_id,product_id,category,rating_excluded_from_model,true_sentiment,text_seen_in_train,nb_pred,logreg_pred,rf_pred,logreg_prob_neg,logreg_prob_neu,logreg_prob_pos,logreg_correct,nb_correct,review_text
+R0801,P036,Fashion,5,positive,0,positive,positive,positive,0.0304,0.019,0.9506,1,1,"The fashion item is worth it, family loves it. Delivery was quick."
+R0802,P099,Grocery,2,negative,0,negative,negative,negative,0.9444,0.015,0.0406,1,1,"The grocery item is very bad, nothing like the photo. Delivery was quick."
+R0803,P019,Electronics,5,positive,0,positive,positive,positive,0.0249,0.0121,0.963,1,1,"The electronics item is very good, family loves it. Delivery was quick."
+R0804,P076,Grocery,5,positive,1,positive,positive,positive,0.0312,0.0186,0.9502,1,1,"The grocery item is great, family loves it. Ordered last month."
+R0805,P028,Grocery,2,negative,0,negative,negative,negative,0.8913,0.0491,0.0596,1,1,"The grocery item is disappointing, stopped working. Packaging was plain."
+R0806,P103,Grocery,4,positive,0,positive,positive,positive,0.028,0.0215,0.9504,1,1,"The grocery item is superb, family loves it. Delivery was quick."
+R0807,P068,Grocery,4,positive,1,positive,positive,positive,0.0214,0.0119,0.9666,1,1,"The grocery item is very good, I would buy again. Packaging was plain."
+R0808,P088,Fashion,5,positive,1,positive,positive,positive,0.0206,0.0123,0.9671,1,1,"The fashion item is great, family loves it."
+R0809,P082,Beauty,5,positive,1,positive,positive,positive,0.0177,0.0088,0.9734,1,1,"The beauty item is very good, works perfectly. Delivery was quick."
+R0810,P081,Fashion,2,negative,1,negative,negative,negative,0.9336,0.0182,0.0482,1,1,"The fashion item is very bad, stopped working. Delivery was quick."
+R0811,P120,Beauty,4,positive,0,positive,positive,positive,0.015,0.0086,0.9764,1,1,"The beauty item is very good, family loves it. Ordered last month."
+R0812,P023,Beauty,2,negative,1,positive,positive,positive,0.0139,0.0121,0.9739,0,0,"The beauty item is excellent, works perfectly. Packaging was plain."
+R0813,P106,Electronics,2,negative,0,negative,negative,negative,0.9366,0.022,0.0414,1,1,"The electronics item is not worth it, arrived damaged. Packaging was plain."
+R0814,P043,Fashion,5,positive,1,positive,positive,positive,0.0211,0.0104,0.9684,1,1,"The fashion item is worth it, I would buy again. Packaging was plain."
+R0815,P120,Electronics,3,neutral,0,neutral,neutral,neutral,0.0589,0.8837,0.0574,1,1,"The electronics item is decent, some pros and cons. Packaging was plain."
+R0816,P003,Fashion,2,negative,0,negative,negative,negative,0.8873,0.0466,0.066,1,1,"The fashion item is disappointing, stopped working."
+R0817,P025,Beauty,5,positive,0,positive,positive,positive,0.0147,0.0136,0.9717,1,1,"The beauty item is excellent, I would buy again. Ordered last month."
+R0818,P092,Fashion,4,positive,1,positive,positive,positive,0.0206,0.0123,0.9671,1,1,"The fashion item is great, family loves it."
+R0819,P007,Home,4,positive,1,positive,positive,positive,0.0095,0.0146,0.9759,1,1,"The home item is superb, family loves it."
+R0820,P077,Home,4,positive,1,positive,positive,positive,0.0112,0.0166,0.9722,1,1,"The home item is superb, exactly as described. Packaging was plain."
+R0821,P037,Beauty,2,negative,1,negative,negative,negative,0.9225,0.0374,0.0401,1,1,"The beauty item is disappointing, arrived damaged."
+R0822,P117,Electronics,1,negative,0,negative,negative,negative,0.9559,0.0193,0.0248,1,1,"The electronics item is terrible, arrived damaged. Delivery was quick."
+R0823,P095,Home,3,neutral,1,neutral,neutral,neutral,0.0589,0.8974,0.0437,1,1,"The home item is decent, does the job. Ordered last month."
+R0824,P081,Home,4,positive,1,positive,positive,positive,0.026,0.0254,0.9486,1,1,"The home item is great, family loves it. Delivery was quick."
+R0825,P056,Electronics,4,positive,1,positive,positive,positive,0.019,0.0091,0.9719,1,1,"The electronics item is very good, I would buy again. Packaging was plain."
+R0826,P036,Home,4,positive,1,positive,positive,positive,0.013,0.0168,0.9702,1,1,"The home item is superb, works perfectly. Packaging was plain."
+R0827,P033,Home,3,neutral,1,neutral,neutral,neutral,0.0246,0.9076,0.0679,1,1,"The home item is average, as expected for the price. Packaging was plain."
+R0828,P112,Electronics,5,positive,1,positive,positive,positive,0.0136,0.0065,0.9799,1,1,"The electronics item is very good, works perfectly."
+R0829,P078,Grocery,2,negative,0,negative,negative,negative,0.9339,0.0274,0.0387,1,1,"The grocery item is very bad, arrived damaged. Packaging was plain."
+R0830,P062,Grocery,3,neutral,1,neutral,neutral,neutral,0.0796,0.8922,0.0283,1,1,"The grocery item is decent, does the job."
+R0831,P053,Electronics,5,positive,1,positive,positive,positive,0.0159,0.0079,0.9761,1,1,"The electronics item is very good, works perfectly. Ordered last month."
+R0832,P047,Home,4,positive,1,positive,positive,positive,0.0112,0.0166,0.9722,1,1,"The home item is superb, exactly as described. Packaging was plain."
+R0833,P114,Fashion,4,positive,1,positive,positive,positive,0.0196,0.012,0.9684,1,1,"The fashion item is great, works perfectly. Packaging was plain."
+R0834,P101,Fashion,4,positive,1,positive,positive,positive,0.0192,0.012,0.9689,1,1,"The fashion item is great, works perfectly. Ordered last month."
+R0835,P040,Home,5,positive,0,positive,positive,positive,0.025,0.0222,0.9528,1,1,"The home item is great, I would buy again. Delivery was quick."
+R0836,P049,Grocery,1,negative,0,negative,negative,negative,0.9339,0.0274,0.0387,1,1,"The grocery item is very bad, arrived damaged. Packaging was plain."
+R0837,P049,Beauty,5,positive,1,positive,positive,positive,0.0202,0.0129,0.9669,1,1,"The beauty item is great, family loves it. Packaging was plain."
+R0838,P074,Grocery,4,positive,1,positive,positive,positive,0.0163,0.011,0.9728,1,1,"The grocery item is very good, exactly as described. Packaging was plain."
+R0839,P025,Electronics,5,positive,0,positive,positive,positive,0.0365,0.0188,0.9447,1,1,"The electronics item is great, family loves it. Delivery was quick."
+R0840,P040,Fashion,5,positive,0,positive,positive,positive,0.0225,0.0153,0.9622,1,1,"The fashion item is excellent, works perfectly. Delivery was quick."
+R0841,P057,Grocery,1,negative,1,negative,negative,negative,0.9333,0.0218,0.0449,1,1,"The grocery item is poor, nothing like the photo. Packaging was plain."
+R0842,P052,Fashion,4,positive,1,positive,positive,positive,0.0093,0.0098,0.9809,1,1,"The fashion item is excellent, exactly as described."
+R0843,P089,Home,4,positive,1,positive,positive,positive,0.0116,0.011,0.9774,1,1,"The home item is very good, exactly as described. Delivery was quick."
+R0844,P019,Fashion,3,neutral,0,neutral,neutral,neutral,0.0495,0.8946,0.0558,1,1,"The fashion item is decent, some pros and cons. Ordered last month."
+R0845,P112,Grocery,3,neutral,0,neutral,neutral,neutral,0.0496,0.8899,0.0604,1,1,"The grocery item is average, some pros and cons. Packaging was plain."
+R0846,P093,Home,5,positive,1,positive,positive,positive,0.0068,0.0136,0.9795,1,1,"The home item is excellent, exactly as described."
+R0847,P086,Home,4,positive,0,positive,positive,positive,0.0115,0.0108,0.9778,1,1,"The home item is very good, works perfectly. Packaging was plain."
+R0848,P016,Beauty,3,neutral,0,neutral,neutral,neutral,0.0436,0.9095,0.047,1,1,"The beauty item is decent, will see how it lasts. Delivery was quick."
+R0849,P042,Beauty,5,positive,1,positive,positive,positive,0.0137,0.0121,0.9742,1,1,"The beauty item is excellent, works perfectly. Ordered last month."
+R0850,P078,Home,4,positive,1,positive,positive,positive,0.013,0.0181,0.9689,1,1,"The home item is excellent, family loves it. Ordered last month."
+R0851,P043,Fashion,5,positive,1,positive,positive,positive,0.0155,0.0082,0.9763,1,1,"The fashion item is very good, I would buy again. Ordered last month."
+R0852,P057,Electronics,4,positive,1,positive,positive,positive,0.015,0.0077,0.9774,1,1,"The electronics item is very good, family loves it."
+R0853,P115,Home,1,negative,0,negative,negative,negative,0.9203,0.0183,0.0614,1,1,"The home item is not worth it, I want a refund. Packaging was plain."
+R0854,P001,Electronics,2,negative,0,negative,negative,negative,0.9546,0.0085,0.037,1,1,"The electronics item is not worth it, I want a refund."
+R0855,P102,Beauty,1,negative,0,negative,negative,negative,0.9333,0.0128,0.0539,1,1,"The beauty item is very bad, I want a refund."
+R0856,P057,Fashion,2,negative,0,negative,negative,negative,0.9298,0.0164,0.0538,1,1,"The fashion item is terrible, I want a refund. Ordered last month."
+R0857,P095,Home,4,positive,0,positive,positive,positive,0.0136,0.0141,0.9723,1,1,"The home item is worth it, works perfectly. Packaging was plain."
+R0858,P012,Home,3,neutral,0,neutral,neutral,neutral,0.0616,0.8843,0.0541,1,1,"The home item is nothing special, does the job. Ordered last month."
+R0859,P074,Grocery,5,positive,0,positive,positive,positive,0.0207,0.019,0.9603,1,1,"The grocery item is excellent, I would buy again. Ordered last month."
+R0860,P089,Fashion,4,positive,1,positive,positive,positive,0.0093,0.0098,0.9809,1,1,"The fashion item is excellent, exactly as described."
+R0861,P104,Fashion,1,negative,0,negative,negative,negative,0.9384,0.0181,0.0435,1,1,"The fashion item is poor, I want a refund. Packaging was plain."
+R0862,P093,Fashion,2,negative,0,negative,negative,negative,0.9509,0.0173,0.0317,1,1,"The fashion item is not worth it, arrived damaged."
+R0863,P116,Beauty,3,neutral,0,neutral,neutral,neutral,0.0931,0.8139,0.0931,1,1,"The beauty item is okay, does the job. Ordered last month."
+R0864,P073,Fashion,4,positive,1,positive,positive,positive,0.0148,0.0076,0.9776,1,1,"The fashion item is very good, I would buy again."
+R0865,P078,Beauty,4,positive,1,positive,positive,positive,0.0154,0.0116,0.973,1,1,"The beauty item is superb, I would buy again. Packaging was plain."
+R0866,P031,Electronics,4,positive,1,positive,positive,positive,0.0292,0.0127,0.9581,1,1,"The electronics item is worth it, I would buy again. Delivery was quick."
+R0867,P012,Home,1,negative,0,negative,negative,negative,0.9104,0.0469,0.0427,1,1,"The home item is terrible, arrived damaged. Packaging was plain."
+R0868,P014,Fashion,4,positive,1,positive,positive,positive,0.0176,0.0086,0.9738,1,1,"The fashion item is worth it, I would buy again."
+R0869,P027,Home,2,negative,0,negative,negative,negative,0.9217,0.0361,0.0422,1,1,"The home item is poor, stopped working. Delivery was quick."
+R0870,P090,Home,5,positive,1,positive,positive,positive,0.0211,0.017,0.9619,1,1,"The home item is worth it, I would buy again. Delivery was quick."
+R0871,P049,Electronics,4,positive,1,positive,positive,positive,0.0223,0.0123,0.9654,1,1,"The electronics item is great, family loves it."
+R0872,P068,Grocery,3,neutral,1,neutral,neutral,neutral,0.0904,0.8556,0.054,1,1,"The grocery item is fine, does the job. Ordered last month."
+R0873,P116,Fashion,2,negative,1,negative,negative,negative,0.9033,0.0252,0.0715,1,1,"The fashion item is disappointing, nothing like the photo. Delivery was quick."
+R0874,P104,Beauty,4,positive,0,positive,positive,positive,0.0126,0.0116,0.9758,1,1,"The beauty item is superb, exactly as described. Packaging was plain."
+R0875,P045,Electronics,3,neutral,0,neutral,neutral,neutral,0.1019,0.8281,0.0701,1,1,"The electronics item is fine, does the job. Ordered last month."
+R0876,P065,Grocery,1,negative,1,negative,negative,negative,0.9373,0.0253,0.0374,1,1,"The grocery item is very bad, arrived damaged. Ordered last month."
+R0877,P074,Beauty,3,neutral,0,neutral,neutral,neutral,0.0385,0.9061,0.0554,1,1,"The beauty item is fine, will see how it lasts. Ordered last month."
+R0878,P025,Home,1,negative,1,negative,negative,negative,0.9262,0.0352,0.0386,1,1,"The home item is poor, stopped working. Packaging was plain."
+R0879,P050,Beauty,5,positive,1,positive,positive,positive,0.0135,0.0078,0.9788,1,1,"The beauty item is very good, I would buy again. Ordered last month."
+R0880,P033,Grocery,4,positive,0,positive,positive,positive,0.0146,0.0139,0.9715,1,1,"The grocery item is superb, exactly as described. Ordered last month."
+R0881,P004,Home,5,positive,0,positive,positive,positive,0.012,0.0171,0.9709,1,1,"The home item is excellent, exactly as described. Delivery was quick."
+R0882,P087,Electronics,1,negative,1,negative,negative,negative,0.9394,0.012,0.0486,1,1,"The electronics item is not worth it, nothing like the photo. Packaging was plain."
+R0883,P082,Fashion,2,negative,0,negative,negative,negative,0.9251,0.0257,0.0491,1,1,"The fashion item is very bad, arrived damaged. Packaging was plain."
+R0884,P088,Beauty,3,neutral,0,neutral,neutral,neutral,0.1006,0.8243,0.0751,1,1,"The beauty item is nothing special, does the job. Packaging was plain."
+R0885,P113,Electronics,1,negative,1,negative,negative,negative,0.9443,0.0216,0.0341,1,1,"The electronics item is poor, stopped working. Ordered last month."
+R0886,P067,Beauty,2,negative,1,negative,negative,negative,0.9079,0.022,0.0702,1,1,"The beauty item is poor, I want a refund. Ordered last month."
+R0887,P024,Fashion,2,negative,0,negative,negative,negative,0.9525,0.0146,0.0329,1,1,"The fashion item is not worth it, stopped working."
+R0888,P042,Home,2,negative,0,negative,negative,negative,0.9104,0.0469,0.0427,1,1,"The home item is terrible, arrived damaged. Packaging was plain."
+R0889,P117,Grocery,4,positive,0,positive,positive,positive,0.0415,0.0248,0.9337,1,1,"The grocery item is great, family loves it. Delivery was quick."
+R0890,P108,Home,1,negative,0,negative,negative,negative,0.9114,0.0308,0.0578,1,1,"The home item is poor, nothing like the photo. Delivery was quick."
+R0891,P088,Beauty,4,positive,0,positive,positive,positive,0.015,0.008,0.9769,1,1,"The beauty item is worth it, I would buy again."
+R0892,P036,Grocery,2,negative,0,negative,negative,negative,0.9515,0.0172,0.0313,1,1,"The grocery item is not worth it, stopped working. Packaging was plain."
+R0893,P086,Beauty,1,negative,0,negative,negative,negative,0.946,0.0159,0.0382,1,1,"The beauty item is not worth it, stopped working."
+R0894,P044,Grocery,5,positive,1,positive,positive,positive,0.0226,0.0123,0.965,1,1,"The grocery item is worth it, I would buy again. Ordered last month."
+R0895,P112,Beauty,3,neutral,0,neutral,neutral,neutral,0.0741,0.8522,0.0737,1,1,"The beauty item is average, does the job. Packaging was plain."
+R0896,P003,Fashion,3,neutral,0,neutral,neutral,neutral,0.0456,0.9038,0.0506,1,1,"The fashion item is fine, some pros and cons."
+R0897,P099,Beauty,1,negative,0,negative,negative,negative,0.946,0.0159,0.0382,1,1,"The beauty item is not worth it, stopped working."
+R0898,P087,Grocery,5,positive,0,positive,positive,positive,0.0116,0.0082,0.9802,1,1,"The grocery item is very good, exactly as described."
+R0899,P117,Home,3,neutral,1,neutral,neutral,neutral,0.0262,0.8867,0.0871,1,1,"The home item is average, as expected for the price. Ordered last month."
+R0900,P056,Electronics,2,negative,0,negative,negative,negative,0.8874,0.0426,0.0701,1,1,"The electronics item is disappointing, stopped working. Packaging was plain."
+R0901,P039,Beauty,2,negative,0,negative,negative,negative,0.9558,0.0204,0.0238,1,1,"The beauty item is terrible, arrived damaged."
+R0902,P072,Fashion,4,positive,0,positive,positive,positive,0.0123,0.0097,0.978,1,1,"The fashion item is great, exactly as described."
+R0903,P081,Home,4,positive,1,positive,positive,positive,0.0116,0.011,0.9774,1,1,"The home item is very good, exactly as described. Delivery was quick."
+R0904,P070,Grocery,5,positive,1,positive,positive,positive,0.0273,0.0144,0.9584,1,1,"The grocery item is very good, I would buy again. Delivery was quick."
+R0905,P012,Fashion,4,positive,1,positive,positive,positive,0.0206,0.0094,0.97,1,1,"The fashion item is very good, works perfectly. Delivery was quick."
+R0906,P090,Home,3,neutral,1,neutral,neutral,neutral,0.0623,0.8789,0.0588,1,1,"The home item is average, does the job. Delivery was quick."
+R0907,P073,Grocery,2,negative,0,negative,negative,negative,0.9498,0.0167,0.0336,1,1,"The grocery item is terrible, nothing like the photo. Delivery was quick."
+R0908,P100,Beauty,4,positive,1,positive,positive,positive,0.0097,0.0102,0.9801,1,1,"The beauty item is excellent, exactly as described. Ordered last month."
+R0909,P097,Home,1,negative,1,negative,negative,negative,0.9196,0.0274,0.053,1,1,"The home item is not worth it, stopped working. Delivery was quick."
+R0910,P050,Electronics,5,positive,0,positive,positive,positive,0.0168,0.0127,0.9705,1,1,"The electronics item is excellent, exactly as described. Delivery was quick."
+R0911,P055,Beauty,1,negative,0,neutral,neutral,neutral,0.0792,0.8783,0.0425,0,0,"The beauty item is decent, does the job."
+R0912,P086,Beauty,4,positive,1,positive,positive,positive,0.0119,0.01,0.978,1,1,"The beauty item is superb, works perfectly."
+R0913,P009,Grocery,4,positive,1,positive,positive,positive,0.0221,0.0138,0.9641,1,1,"The grocery item is worth it, works perfectly. Packaging was plain."
+R0914,P052,Grocery,5,positive,0,positive,positive,positive,0.0197,0.0173,0.963,1,1,"The grocery item is excellent, works perfectly. Ordered last month."
+R0915,P079,Beauty,3,neutral,0,neutral,neutral,neutral,0.0891,0.8393,0.0716,1,1,"The beauty item is nothing special, does the job. Ordered last month."
+R0916,P116,Electronics,5,positive,1,positive,positive,positive,0.0213,0.0125,0.9662,1,1,"The electronics item is great, exactly as described. Delivery was quick."
+R0917,P117,Home,3,neutral,1,neutral,neutral,neutral,0.0208,0.9532,0.026,1,1,"The home item is decent, will see how it lasts."
+R0918,P068,Electronics,4,positive,0,positive,positive,positive,0.0154,0.0108,0.9738,1,1,"The electronics item is superb, works perfectly."
+R0919,P102,Beauty,4,positive,0,positive,positive,positive,0.0202,0.0137,0.9661,1,1,"The beauty item is superb, works perfectly. Delivery was quick."
+R0920,P065,Beauty,2,negative,0,negative,negative,negative,0.9068,0.0136,0.0795,1,1,"The beauty item is not worth it, I want a refund. Ordered last month."
+R0921,P087,Grocery,5,positive,0,positive,positive,positive,0.0184,0.0108,0.9708,1,1,"The grocery item is very good, exactly as described. Delivery was quick."
+R0922,P002,Electronics,1,negative,1,positive,positive,positive,0.0159,0.0079,0.9761,0,0,"The electronics item is very good, works perfectly. Ordered last month."
+R0923,P032,Home,2,negative,0,negative,negative,negative,0.9449,0.0199,0.0352,1,1,"The home item is terrible, I want a refund."
+R0924,P056,Home,3,neutral,1,neutral,neutral,neutral,0.0246,0.9076,0.0679,1,1,"The home item is average, as expected for the price. Packaging was plain."
+R0925,P062,Home,3,neutral,1,neutral,neutral,neutral,0.0355,0.9181,0.0464,1,1,"The home item is decent, some pros and cons. Packaging was plain."
+R0926,P089,Beauty,2,negative,0,negative,negative,negative,0.9552,0.0126,0.0323,1,1,"The beauty item is terrible, I want a refund."
+R0927,P103,Beauty,2,negative,1,negative,negative,negative,0.9459,0.0197,0.0344,1,1,"The beauty item is terrible, stopped working. Packaging was plain."
+R0928,P052,Home,3,neutral,0,neutral,neutral,neutral,0.0564,0.9014,0.0422,1,1,"The home item is nothing special, does the job."
+R0929,P023,Grocery,5,positive,1,positive,positive,positive,0.0277,0.0204,0.9519,1,1,"The grocery item is excellent, works perfectly. Delivery was quick."
+R0930,P048,Grocery,3,neutral,0,neutral,neutral,neutral,0.0385,0.8767,0.0848,1,1,"The grocery item is average, as expected for the price. Ordered last month."
+R0931,P030,Home,2,negative,0,negative,negative,negative,0.9031,0.0257,0.0712,1,1,"The home item is very bad, nothing like the photo. Ordered last month."
+R0932,P048,Beauty,3,neutral,0,neutral,neutral,neutral,0.1062,0.796,0.0978,1,1,"The beauty item is okay, does the job. Packaging was plain."
+R0933,P001,Beauty,4,positive,1,positive,positive,positive,0.0129,0.0074,0.9796,1,1,"The beauty item is very good, works perfectly. Packaging was plain."
+R0934,P008,Grocery,3,neutral,1,neutral,neutral,neutral,0.0263,0.9457,0.0281,1,1,"The grocery item is average, will see how it lasts."
+R0935,P092,Grocery,2,negative,0,negative,negative,negative,0.9656,0.0196,0.0148,1,1,"The grocery item is terrible, arrived damaged."
+R0936,P035,Grocery,3,neutral,0,neutral,neutral,neutral,0.0388,0.9177,0.0435,1,1,"The grocery item is average, some pros and cons."
+R0937,P079,Home,5,positive,1,positive,positive,positive,0.012,0.0178,0.9702,1,1,"The home item is excellent, family loves it. Packaging was plain."
+R0938,P042,Electronics,4,positive,0,positive,positive,positive,0.0265,0.0122,0.9613,1,1,"The electronics item is worth it, works perfectly. Delivery was quick."
+R0939,P073,Beauty,4,positive,0,positive,positive,positive,0.0164,0.0112,0.9723,1,1,"The beauty item is great, works perfectly. Ordered last month."
+R0940,P108,Beauty,2,negative,1,negative,negative,negative,0.8527,0.0287,0.1186,1,1,"The beauty item is disappointing, I want a refund. Ordered last month."
+R0941,P105,Beauty,5,positive,0,positive,positive,positive,0.0154,0.0097,0.9749,1,1,"The beauty item is worth it, works perfectly. Packaging was plain."
+R0942,P103,Home,5,positive,1,positive,positive,positive,0.0177,0.0199,0.9624,1,1,"The home item is superb, I would buy again. Delivery was quick."
+R0943,P047,Home,4,positive,1,positive,positive,positive,0.0133,0.0118,0.9749,1,1,"The home item is worth it, I would buy again."
+R0944,P024,Electronics,2,negative,0,negative,negative,negative,0.9528,0.0173,0.0298,1,1,"The electronics item is terrible, stopped working. Delivery was quick."
+R0945,P032,Electronics,4,positive,1,positive,positive,positive,0.0176,0.013,0.9695,1,1,"The electronics item is excellent, works perfectly. Packaging was plain."
+R0946,P030,Home,4,positive,1,positive,positive,positive,0.0211,0.017,0.9619,1,1,"The home item is worth it, I would buy again. Delivery was quick."
+R0947,P071,Beauty,2,negative,0,negative,negative,negative,0.9359,0.0224,0.0417,1,1,"The beauty item is terrible, stopped working. Ordered last month."
+R0948,P079,Grocery,3,neutral,0,neutral,neutral,neutral,0.0699,0.8825,0.0476,1,1,"The grocery item is nothing special, some pros and cons. Delivery was quick."
+R0949,P009,Grocery,5,positive,1,positive,positive,positive,0.0182,0.0101,0.9716,1,1,"The grocery item is very good, I would buy again."
+R0950,P109,Fashion,1,negative,1,negative,negative,negative,0.9532,0.0136,0.0332,1,1,"The fashion item is terrible, nothing like the photo."
+R0951,P107,Grocery,4,positive,1,positive,positive,positive,0.0267,0.0157,0.9575,1,1,"The grocery item is great, I would buy again."
+R0952,P039,Home,5,positive,1,positive,positive,positive,0.0092,0.0141,0.9767,1,1,"The home item is superb, exactly as described. Ordered last month."
+R0953,P095,Grocery,3,neutral,0,neutral,neutral,neutral,0.0385,0.8767,0.0848,1,1,"The grocery item is average, as expected for the price. Ordered last month."
+R0954,P062,Home,3,neutral,1,neutral,neutral,neutral,0.0173,0.9537,0.029,1,1,"The home item is average, will see how it lasts."
+R0955,P055,Grocery,3,neutral,0,neutral,neutral,neutral,0.0564,0.9085,0.0351,1,1,"The grocery item is average, does the job."
+R0956,P078,Home,4,positive,1,positive,positive,positive,0.013,0.0165,0.9706,1,1,"The home item is superb, family loves it. Ordered last month."
+R0957,P005,Home,3,neutral,0,neutral,neutral,neutral,0.0203,0.9368,0.0429,1,1,"The home item is decent, as expected for the price."
+R0958,P025,Fashion,1,negative,0,negative,negative,negative,0.9037,0.016,0.0803,1,1,"The fashion item is very bad, I want a refund. Ordered last month."
+R0959,P036,Grocery,4,positive,1,positive,positive,positive,0.0214,0.0119,0.9666,1,1,"The grocery item is very good, I would buy again. Packaging was plain."
+R0960,P019,Fashion,4,positive,0,positive,positive,positive,0.0123,0.0097,0.978,1,1,"The fashion item is great, exactly as described."
+R0961,P058,Grocery,2,negative,1,positive,positive,positive,0.0209,0.0161,0.963,0,0,"The grocery item is superb, family loves it. Ordered last month."
+R0962,P025,Grocery,4,positive,1,positive,positive,positive,0.018,0.014,0.968,1,1,"The grocery item is superb, I would buy again."
+R0963,P050,Home,3,neutral,0,neutral,neutral,neutral,0.0322,0.8846,0.0832,1,1,"The home item is okay, as expected for the price. Packaging was plain."
+R0964,P027,Home,4,positive,1,positive,positive,positive,0.0123,0.0177,0.97,1,1,"The home item is excellent, works perfectly. Packaging was plain."
+R0965,P081,Grocery,2,negative,0,negative,negative,negative,0.9367,0.0169,0.0465,1,1,"The grocery item is very bad, nothing like the photo. Ordered last month."
+R0966,P014,Fashion,5,positive,1,positive,positive,positive,0.0093,0.0098,0.9809,1,1,"The fashion item is excellent, exactly as described."
+R0967,P023,Electronics,1,negative,0,negative,negative,negative,0.9528,0.0173,0.0298,1,1,"The electronics item is terrible, stopped working. Delivery was quick."
+R0968,P033,Beauty,3,neutral,0,neutral,neutral,neutral,0.0661,0.8605,0.0734,1,1,"The beauty item is fine, some pros and cons. Delivery was quick."
+R0969,P070,Home,4,positive,1,positive,positive,positive,0.0086,0.0147,0.9767,1,1,"The home item is excellent, exactly as described. Ordered last month."
+R0970,P015,Fashion,1,negative,0,negative,negative,negative,0.9495,0.027,0.0235,1,1,"The fashion item is poor, arrived damaged."
+R0971,P116,Grocery,1,negative,1,negative,negative,negative,0.9478,0.012,0.0402,1,1,"The grocery item is not worth it, I want a refund. Packaging was plain."
+R0972,P080,Fashion,1,negative,0,negative,negative,negative,0.9236,0.0377,0.0388,1,1,"The fashion item is poor, arrived damaged. Packaging was plain."
+R0973,P095,Fashion,3,neutral,1,neutral,neutral,neutral,0.0473,0.8541,0.0985,1,1,"The fashion item is nothing special, as expected for the price. Ordered last month."
+R0974,P020,Home,1,negative,1,negative,negative,negative,0.9269,0.0192,0.0539,1,1,"The home item is not worth it, nothing like the photo. Delivery was quick."
+R0975,P049,Electronics,3,neutral,1,neutral,neutral,neutral,0.0449,0.8683,0.0867,1,1,"The electronics item is decent, as expected for the price. Ordered last month."
+R0976,P011,Beauty,5,positive,1,positive,positive,positive,0.028,0.0157,0.9564,1,1,"The beauty item is great, I would buy again. Delivery was quick."
+R0977,P010,Home,4,positive,1,positive,positive,positive,0.0113,0.0107,0.978,1,1,"The home item is very good, works perfectly. Ordered last month."
+R0978,P076,Electronics,5,positive,0,positive,positive,positive,0.0241,0.011,0.9648,1,1,"The electronics item is very good, I would buy again. Delivery was quick."
+R0979,P079,Fashion,1,negative,0,negative,negative,negative,0.9509,0.0173,0.0317,1,1,"The fashion item is not worth it, arrived damaged."
+R0980,P043,Electronics,4,positive,1,positive,positive,positive,0.0222,0.0094,0.9684,1,1,"The electronics item is very good, works perfectly. Delivery was quick."
+R0981,P015,Beauty,4,positive,0,positive,positive,positive,0.0232,0.0134,0.9635,1,1,"The beauty item is great, works perfectly. Delivery was quick."
+R0982,P112,Grocery,2,negative,1,negative,negative,negative,0.9689,0.0159,0.0152,1,1,"The grocery item is terrible, stopped working."
+R0983,P027,Home,2,negative,0,negative,negative,negative,0.933,0.0253,0.0417,1,1,"The home item is not worth it, stopped working."
+R0984,P105,Fashion,4,positive,0,positive,positive,positive,0.0304,0.019,0.9506,1,1,"The fashion item is worth it, family loves it. Delivery was quick."
+R0985,P051,Grocery,1,negative,1,positive,positive,positive,0.0312,0.0186,0.9502,0,0,"The grocery item is great, family loves it. Ordered last month."
+R0986,P084,Fashion,4,positive,0,positive,positive,positive,0.0156,0.0111,0.9734,1,1,"The fashion item is superb, I would buy again. Ordered last month."
+R0987,P083,Grocery,4,positive,0,positive,positive,positive,0.0237,0.016,0.9603,1,1,"The grocery item is great, works perfectly. Ordered last month."
+R0988,P105,Home,2,negative,0,negative,negative,negative,0.9307,0.0354,0.0339,1,1,"The home item is terrible, arrived damaged. Delivery was quick."
+R0989,P087,Home,4,positive,1,positive,positive,positive,0.0146,0.0185,0.9669,1,1,"The home item is worth it, family loves it."
+R0990,P110,Beauty,5,positive,0,positive,positive,positive,0.0292,0.0177,0.9531,1,1,"The beauty item is great, family loves it. Delivery was quick."
+R0991,P060,Beauty,2,negative,1,negative,negative,negative,0.9169,0.017,0.0661,1,1,"The beauty item is very bad, nothing like the photo. Ordered last month."
+R0992,P092,Electronics,5,positive,0,neutral,neutral,neutral,0.1418,0.7976,0.0606,0,0,"The electronics item is decent, does the job. Delivery was quick."
+R0993,P008,Home,2,negative,1,negative,negative,negative,0.9143,0.0209,0.0647,1,1,"The home item is not worth it, nothing like the photo. Packaging was plain."
+R0994,P072,Beauty,4,positive,1,positive,positive,positive,0.0127,0.0074,0.9799,1,1,"The beauty item is very good, works perfectly. Ordered last month."
+R0995,P088,Grocery,4,positive,0,positive,positive,positive,0.0161,0.0142,0.9697,1,1,"The grocery item is superb, family loves it."
+R0996,P091,Electronics,2,negative,0,negative,negative,negative,0.9308,0.024,0.0452,1,1,"The electronics item is very bad, arrived damaged. Packaging was plain."
+R0997,P052,Home,1,negative,1,negative,negative,negative,0.9172,0.0215,0.0614,1,1,"The home item is not worth it, nothing like the photo. Ordered last month."
+R0998,P019,Home,2,negative,1,negative,negative,negative,0.9269,0.0192,0.0539,1,1,"The home item is not worth it, nothing like the photo. Delivery was quick."
+R0999,P075,Beauty,4,positive,0,positive,positive,positive,0.02,0.0137,0.9663,1,1,"The beauty item is worth it, family loves it. Ordered last month."
+R1000,P055,Fashion,1,negative,1,negative,negative,negative,0.9532,0.0104,0.0364,1,1,"The fashion item is not worth it, nothing like the photo."

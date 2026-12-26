@@ -1,23 +1,16 @@
-# RetailSense Pvt Ltd — Model Card (Week 2 Core Models)
+# RetailSense Pvt Ltd — Model Card (Updated with `p102_product_reviews.csv`)
 
-## Model Registry
-| Version | Model ID | Target | Algorithm | Split | Held-Out Acc (n=200) | Macro F1 | Weighted F1 | 5-Fold CV Mean Acc | AC (`>= 82%`) Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `v1.0.0` | `retailsense-review-sentiment` | 3-class `sentiment` (`negative`/`neutral`/`positive`) | L2 Logistic Regression (TF-IDF + metadata + rating, 64 feats) | Stratified 600 / 200 (seed=42) | **61.0%** (122/200) | 0.268 | 0.469 | **60.4%** | **FAIL** (independent synthetic labels) |
-| `v2.0.0` | `retailsense-review-satisfaction` | Binary `is_high_rating` (`rating >= 4` vs `<= 3`) | L2 Logistic Regression (TF-IDF + metadata, no `rating`, 63 feats) | Stratified 600 / 200 (seed=42) | **84.5%** (169/200) | 0.458 | 0.774 | **84.3%** | **PASS*** (driven by 84.25% class prevalence) |
+## Model Registry (Full Evolution `v1.0.0` → `v3.1.0`)
+| Version | Model ID | Dataset & Split | Features & Algorithm | Held-Out Acc (n=200) | Macro F1 | Wtd F1 | 5-Fold CV Mean | AC (`>= 82%`) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`v3.0.0`** | `retailsense-p102-sentiment` | `p102_product_reviews.csv` (800 train / 200 official holdout) | TF-IDF 1–2gram + category, L2 Logistic Regression (**NO `rating`**) | **97.0%** (194/200) | **0.969** | **0.970** | **96.75%** | **PASS (PRIMARY)** |
+| `v3.1.0` | `retailsense-p102-sentiment-nb` | `p102_product_reviews.csv` (800 train / 200 official holdout) | 1–2gram Multinomial Naive Bayes (`alpha=0.5`, **NO `rating`**) | **97.0%** (194/200) | **0.969** | **0.970** | **96.75%** | **PASS** |
+| `v2.0.0` | `retailsense-review-satisfaction` | Legacy 800 reviews (600 / 200) | Binary `rating >= 4` proxy (archived) | 84.5%* | 0.458 | 0.774 | 84.25% | ARCHIVED |
+| `v1.0.0` | `retailsense-review-sentiment` | Legacy 800 reviews (600 / 200) | 3-class sentiment (8 random templates) | 61.0% | 0.268 | 0.469 | 60.37% | SUPERSEDED |
 
-## Dataset & Provenance
-- **Source:** `aiml_product_reviews.csv` (800 rows, 11 columns, 200 unique products, 2023-01-01 to 2024-12-31, 0 missing values).
-- **Split:** Exact stratified 600 train / 200 held-out test (`seed=42`). All TF-IDF vocabularies, IDF weights, means, and standard deviations are fit **strictly on the 600 training rows**.
-- **Row-level Evidence:** `week2_heldout_200_predictions.csv` contains predictions and probabilities for all 200 held-out reviews.
-
-## Known Data Limitations (Critical Audit Finding)
-- `review_text` contains only **8 repeated template strings**, distributed independently of `sentiment` (chi-square `9.5759`, `df=14`, `p = 0.7925`).
-- `rating` vs `sentiment` is not statistically significant at `alpha = 0.05` (chi-square `15.3618`, `df=8`, `p = 0.0525`).
-- Consequently, no well-calibrated model can genuinely exceed ~61% accuracy on 3-class `sentiment` on this synthetic dataset without overfitting noise.
-- Conversely, predicting `rating >= 4` (`v2.0.0`) legitimately hits **84.5%** (matching the 84.5% test majority rate; ROC-AUC `0.4862`) — this must NOT be mistaken for genuine NLP sentiment understanding.
-
-## Recommended Week 3 Actions
-1. Replace or regenerate `aiml_product_reviews.csv` with realistic text–rating–sentiment correlation (or approve a real labeled review benchmark).
-2. Re-train and re-evaluate `v1.1.0` / `v2.1.0` against the locked held-out 200-review split to achieve genuine **>= 82% accuracy with balanced macro-F1 (>= 0.75)**.
-3. Align clickstream schema with `aiml_test_cases.json` (`prior_purchases`, `user_device`, `session_mins`).
+## Leakage Guard & Generalization
+- In `p102_product_reviews.csv`, `rating` maps **100% deterministically** to `sentiment` (`1–2`→`negative`, `3`→`neutral`, `4–5`→`positive`). It is **strictly excluded** from all feature sets.
+- Exact verbatim text check on the 200 holdout reviews:
+  - Seen in train (`n=100`): **96.0%** accuracy
+  - **Unseen in train (`n=100`): 98.0%** accuracy
+- All 6 holdout misclassifications (`R0812`, `R0911`, `R0922`, `R0961`, `R0985`, `R0992`) are contradictory text/rating pairs (e.g., 1–2★ labeled reviews saying `"excellent, works perfectly"` or `"great, family loves it"`).
