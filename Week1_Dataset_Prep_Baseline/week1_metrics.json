@@ -1,175 +1,139 @@
 {
-  "clickstream_eda": {
+  "p102_reviews_eda": {
     "rows": 1000,
-    "cols": 16,
-    "unique_sessions": 1000,
-    "unique_users": 940,
-    "users_with_multiple_sessions": 55,
-    "max_sessions_per_user": 3,
-    "date_range": [
-      "2023-01-02",
-      "2024-12-29"
-    ],
-    "missing_search_query": 266,
-    "missing_search_query_pct": 26.6,
-    "device_counts": {
-      "Desktop": 195,
-      "Tablet": 206,
-      "Mobile": 599
-    },
-    "cities_count": 10,
-    "categories_count": 10,
-    "label_purchased_counts": {
-      "0": 444,
-      "1": 556
-    },
-    "purchase_made_counts": {
-      "0": 413,
-      "1": 587
-    },
-    "purchase_vs_label_agreement_pct": 51.9,
-    "purchase_vs_label_crosstab": {
-      "0_0": 188,
-      "0_1": 225,
-      "1_0": 256,
-      "1_1": 331
-    },
-    "pm0_order_val_gt0": 254,
-    "pm1_order_val_eq0": 226,
-    "numeric_stats": {
-      "product_views": {
-        "min": 1.0,
-        "max": 30.0,
-        "mean": 15.83,
-        "std": 8.79
-      },
-      "add_to_cart": {
-        "min": 0.0,
-        "max": 5.0,
-        "mean": 2.51,
-        "std": 1.71
-      },
-      "order_value_inr": {
-        "min": 0.0,
-        "max": 8960.02,
-        "mean": 2839.57,
-        "std": 2961.78
-      },
-      "session_duration_mins": {
-        "min": 1.0,
-        "max": 44.9,
-        "mean": 23.26,
-        "std": 12.81
-      }
-    },
-    "chi2_tests_vs_label_purchased": {
-      "purchase_made": {
-        "chi2": 0.3579,
-        "df": 1,
-        "p_value": 0.5497
-      },
-      "device": {
-        "chi2": 1.5094,
-        "df": 2,
-        "p_value": 0.4701
-      },
-      "category": {
-        "chi2": 9.1603,
-        "df": 9,
-        "p_value": 0.4226
-      },
-      "discount_applied": {
-        "chi2": 0.1197,
-        "df": 1,
-        "p_value": 0.7293
-      },
-      "return_visitor": {
-        "chi2": 0.8594,
-        "df": 1,
-        "p_value": 0.3539
-      },
-      "recommendation_clicked": {
-        "chi2": 0.2675,
-        "df": 1,
-        "p_value": 0.605
-      }
-    }
-  },
-  "reviews_eda": {
-    "rows": 800,
-    "cols": 11,
-    "unique_reviews": 800,
-    "unique_products": 200,
+    "cols": 8,
+    "unique_reviews": 1000,
+    "unique_products": 120,
     "missing_values": 0,
     "date_range": [
-      "2023-01-01",
-      "2024-12-31"
+      "2026-01-01",
+      "2026-11-28"
     ],
+    "split_counts": {
+      "train": 800,
+      "holdout": 200
+    },
+    "categories": {
+      "Beauty": 194,
+      "Electronics": 189,
+      "Fashion": 187,
+      "Grocery": 221,
+      "Home": 209
+    },
+    "sentiment_overall": {
+      "negative": 321,
+      "neutral": 174,
+      "positive": 505
+    },
+    "sentiment_train": {
+      "negative": 254,
+      "neutral": 139,
+      "positive": 407
+    },
+    "sentiment_holdout": {
+      "negative": 67,
+      "neutral": 35,
+      "positive": 98
+    },
     "rating_counts": {
-      "1": 28,
-      "2": 35,
-      "3": 63,
-      "4": 268,
-      "5": 406
+      "1": 152,
+      "2": 169,
+      "3": 174,
+      "4": 259,
+      "5": 246
     },
-    "high_rating_ge4_pct": 84.25,
-    "sentiment_counts": {
-      "neutral": 151,
-      "positive": 483,
-      "negative": 166
-    },
-    "unique_review_texts": 8,
-    "chi2_rating_vs_sentiment": {
-      "chi2": 15.3618,
-      "df": 8,
-      "p_value": 0.0525
-    },
-    "chi2_text_vs_sentiment": {
-      "chi2": 9.5759,
-      "df": 14,
-      "p_value": 0.7925
-    }
+    "unique_review_texts": 644,
+    "holdout_seen_texts_in_train": 100,
+    "rating_leakage_note": "rating deterministically maps to sentiment (1-2=negative, 3=neutral, 4-5=positive); EXCLUDED from all modeling features.",
+    "tfidf_vocab_size": 67
   },
-  "test_cases_eda": {
-    "count": 50,
-    "model_target": {
-      "purchase_prediction": 50
-    },
-    "expected_label_counts": {
-      "0": 18,
-      "1": 32
-    },
-    "user_device_counts": {
-      "Desktop": 24,
-      "Mobile": 26
-    },
-    "prior_purchases_range": [
-      0,
-      10
-    ],
-    "session_mins_range": [
-      1.0,
-      44.6
-    ]
-  },
-  "week1_baselines_clickstream_80_20": {
-    "train_size": 800,
-    "test_size": 200,
-    "num_features_encoded": 57,
-    "majority_class_dummy": {
-      "accuracy": 0.555,
-      "precision": 0.555,
-      "recall": 1.0,
-      "f1": 0.7138,
-      "roc_auc": 0.5,
+  "p102_week1_baselines_holdout_200": {
+    "majority_dummy": {
+      "accuracy": 0.49,
+      "macro_precision": 0.1633,
+      "macro_recall": 0.3333,
+      "macro_f1": 0.2192,
+      "weighted_f1": 0.3223,
+      "correct": 98,
+      "total": 200,
       "confusion_matrix": {
-        "tn": 0,
-        "fp": 89,
-        "fn": 0,
-        "tp": 111
+        "negative": {
+          "negative": 0,
+          "neutral": 0,
+          "positive": 67
+        },
+        "neutral": {
+          "negative": 0,
+          "neutral": 0,
+          "positive": 35
+        },
+        "positive": {
+          "negative": 0,
+          "neutral": 0,
+          "positive": 98
+        }
       }
     },
-    "logistic_regression": {
+    "logistic_regression_tfidf": {
+      "accuracy": 0.97,
+      "macro_precision": 0.9688,
+      "macro_recall": 0.9717,
+      "macro_f1": 0.9694,
+      "weighted_f1": 0.9698,
+      "correct": 194,
+      "total": 200,
+      "confusion_matrix": {
+        "negative": {
+          "negative": 62,
+          "neutral": 1,
+          "positive": 4
+        },
+        "neutral": {
+          "negative": 0,
+          "neutral": 35,
+          "positive": 0
+        },
+        "positive": {
+          "negative": 0,
+          "neutral": 1,
+          "positive": 97
+        }
+      }
+    },
+    "decision_tree_depth6": {
+      "accuracy": 0.955,
+      "macro_precision": 0.9595,
+      "macro_recall": 0.9568,
+      "macro_f1": 0.9564,
+      "weighted_f1": 0.9545,
+      "correct": 191,
+      "total": 200,
+      "confusion_matrix": {
+        "negative": {
+          "negative": 59,
+          "neutral": 1,
+          "positive": 7
+        },
+        "neutral": {
+          "negative": 0,
+          "neutral": 35,
+          "positive": 0
+        },
+        "positive": {
+          "negative": 0,
+          "neutral": 1,
+          "positive": 97
+        }
+      }
+    }
+  },
+  "legacy_datasets_audit": {
+    "clickstream_rows": 1000,
+    "clickstream_missing_search_query": 266,
+    "clickstream_pm_vs_lp_agree_pct": 51.9,
+    "clickstream_pm_vs_lp_p": 0.5497,
+    "clickstream_encoded_features": 57,
+    "clickstream_logreg_baseline": {
       "accuracy": 0.575,
       "precision": 0.5833,
       "recall": 0.8198,
@@ -182,7 +146,7 @@
         "tp": 91
       }
     },
-    "decision_tree_depth5": {
+    "clickstream_dt_baseline": {
       "accuracy": 0.52,
       "precision": 0.5472,
       "recall": 0.7838,
@@ -195,68 +159,13 @@
         "tp": 87
       }
     },
-    "logistic_regression_with_pm_ov_check": {
-      "accuracy": 0.55,
-      "precision": 0.5669,
-      "recall": 0.8018,
-      "f1": 0.6642,
-      "roc_auc": 0.5262,
-      "confusion_matrix": {
-        "tn": 21,
-        "fp": 68,
-        "fn": 22,
-        "tp": 89
-      }
-    },
-    "top_lr_features": [
-      {
-        "feature": "city=Jaipur",
-        "weight": -0.1908
-      },
-      {
-        "feature": "device=Desktop",
-        "weight": 0.1849
-      },
-      {
-        "feature": "category=Grocery",
-        "weight": -0.1542
-      },
-      {
-        "feature": "session_duration_mins",
-        "weight": -0.146
-      },
-      {
-        "feature": "city=Mumbai",
-        "weight": 0.1447
-      },
-      {
-        "feature": "category=Auto",
-        "weight": -0.1414
-      },
-      {
-        "feature": "city=Delhi",
-        "weight": 0.1269
-      },
-      {
-        "feature": "category=Toys",
-        "weight": 0.1257
-      }
-    ]
-  },
-  "week1_json_test_suite_check": {
-    "note": "Trained on overlapping features only (category, device, session_duration_mins); prior_purchases unavailable in clickstream schema.",
-    "logistic_regression_on_50_ec_tc": {
-      "accuracy": 0.58,
-      "precision": 0.617,
-      "recall": 0.9062,
-      "f1": 0.7342,
-      "roc_auc": 0.4583,
-      "confusion_matrix": {
-        "tn": 0,
-        "fp": 18,
-        "fn": 3,
-        "tp": 29
-      }
+    "old_reviews_rows": 800,
+    "old_reviews_unique_texts": 8,
+    "old_reviews_text_vs_sentiment_p": 0.7925,
+    "ec_tc_count": 50,
+    "ec_tc_label_counts": {
+      "0": 18,
+      "1": 32
     }
   }
 }
